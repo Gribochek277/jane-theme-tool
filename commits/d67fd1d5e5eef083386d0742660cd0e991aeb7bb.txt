@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: d67fd1d5e5eef083386d0742660cd0e991aeb7bb
+date: 2026-01-17T20:11:06+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+AI used to remove imagemagick dependency to extract the colors
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
