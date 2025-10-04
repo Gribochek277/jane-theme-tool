@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 6a0c63bbfc8fad9e2c5099e5ac4db4744e0f3fbe
+date: 2025-10-04T18:52:41+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add yaru theming
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
