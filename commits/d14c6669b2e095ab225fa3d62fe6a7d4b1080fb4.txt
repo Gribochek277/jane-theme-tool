@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: d14c6669b2e095ab225fa3d62fe6a7d4b1080fb4
+date: 2025-10-04T14:08:44+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Make the 8-15 ansi brighter
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
