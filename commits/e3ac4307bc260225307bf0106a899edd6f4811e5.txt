@@ -1,0 +1,15 @@
+repository: serhii/jane-theme-tool
+commit: e3ac4307bc260225307bf0106a899edd6f4811e5
+date: 2025-10-04T19:29:07+02:00
+author: bjarneo <bjarneo@users.noreply.github.com>
+branches: main
+
+message:
+Update README with GitHub assets link
+Added a link to GitHub assets in the README.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
