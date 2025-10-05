@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 052e2e25dcd4ab51b1de32cd9df4d0c93a7391aa
+date: 2025-10-05T17:29:44+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Fix the bug where blueprints does not load
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
