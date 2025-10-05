@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: e98ab7b3c508315c545a58dcd4b8123367731922
+date: 2025-10-05T10:59:12+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add adjustments to a sidebar and move blueprints to a modal
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
