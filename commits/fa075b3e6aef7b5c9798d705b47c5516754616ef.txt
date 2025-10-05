@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: fa075b3e6aef7b5c9798d705b47c5516754616ef
+date: 2025-10-05T15:10:14+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Debounce slider
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
