@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: b6b1f9e6ed723549a2250ed560a3e02bd8011239
+date: 2025-10-05T16:57:18+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Lock specific colors while adjusting sliders or randomizing
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
