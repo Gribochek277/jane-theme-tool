@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: fc3b3a94ed54b23a8153877fc8a4ac1dc55a34ad
+date: 2025-10-05T21:00:44+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add wallhaven integration and browser
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
