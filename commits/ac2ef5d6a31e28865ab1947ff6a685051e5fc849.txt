@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: ac2ef5d6a31e28865ab1947ff6a685051e5fc849
+date: 2025-10-05T15:21:10+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Move the wcag section
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
