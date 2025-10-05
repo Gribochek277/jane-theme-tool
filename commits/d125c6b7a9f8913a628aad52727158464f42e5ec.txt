@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: d125c6b7a9f8913a628aad52727158464f42e5ec
+date: 2025-10-05T21:02:55+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Save light mode to blueprint
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
