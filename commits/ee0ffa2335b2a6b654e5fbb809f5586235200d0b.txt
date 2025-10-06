@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: ee0ffa2335b2a6b654e5fbb809f5586235200d0b
+date: 2025-10-06T13:22:27+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Move the light mode switch
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
