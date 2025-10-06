@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: f29b1dac8f698b9cf545032de5ffaa918537e45f
+date: 2025-10-06T21:05:57+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add gamma correction to the color blindness simulation to improve the accuracy
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
