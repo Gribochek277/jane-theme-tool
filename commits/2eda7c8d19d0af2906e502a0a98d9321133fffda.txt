@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 2eda7c8d19d0af2906e502a0a98d9321133fffda
+date: 2025-10-06T22:55:51+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Remove Harmony, does not provide any good value
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
