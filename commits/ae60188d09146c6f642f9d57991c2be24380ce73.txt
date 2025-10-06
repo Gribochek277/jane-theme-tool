@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: ae60188d09146c6f642f9d57991c2be24380ce73
+date: 2025-10-06T21:16:46+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Change to sharp corners
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
