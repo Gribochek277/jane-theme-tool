@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: efab7491b8d509f1504271756739930f4b43f67d
+date: 2025-10-07T19:01:14+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add a neovim theme section
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
