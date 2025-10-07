@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: b28f4be131e6090a5073f752c487afdbf52e5282
+date: 2025-10-07T19:06:13+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Update nvim theme authors
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
