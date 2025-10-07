@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 8306ac17d4b09f72769f9363755d9fa9951d4c46
+date: 2025-10-07T20:28:13+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Remove color harmony
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
