@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 7b18522aa68b563fc8c4cf46d5ea2efcef3d5bc0
+date: 2025-10-08T22:23:35+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Make the fav look better for wallpapers
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
