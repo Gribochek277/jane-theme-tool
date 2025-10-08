@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: eab97ce4331a14b98d6839d9a004c728042784ef
+date: 2025-10-08T21:12:58+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Update readme
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
