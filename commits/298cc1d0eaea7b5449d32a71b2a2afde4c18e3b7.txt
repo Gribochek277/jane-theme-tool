@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 298cc1d0eaea7b5449d32a71b2a2afde4c18e3b7
+date: 2025-10-08T22:09:52+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Remove many of the background layers for the wp thumbnails
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
