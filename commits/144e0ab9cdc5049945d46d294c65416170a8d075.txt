@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 144e0ab9cdc5049945d46d294c65416170a8d075
+date: 2025-10-09T15:21:24+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Swap the colors for the hyprlock
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
