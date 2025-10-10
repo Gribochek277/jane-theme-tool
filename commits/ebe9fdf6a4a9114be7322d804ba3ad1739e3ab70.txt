@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: ebe9fdf6a4a9114be7322d804ba3ad1739e3ab70
+date: 2025-10-10T22:22:46+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Override the GTK theme system wide
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
