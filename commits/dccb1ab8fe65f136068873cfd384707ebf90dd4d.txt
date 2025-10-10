@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: dccb1ab8fe65f136068873cfd384707ebf90dd4d
+date: 2025-10-10T22:32:03+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add gtk override as a config, persist config
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
