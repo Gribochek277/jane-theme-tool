@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 048aeb17675ddfc76a4252dd547be0603a3c4c53
+date: 2025-10-11T10:18:18+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add single-color ANSI palette generator to experimental settings
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
