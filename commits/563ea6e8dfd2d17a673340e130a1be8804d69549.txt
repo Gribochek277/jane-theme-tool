@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 563ea6e8dfd2d17a673340e130a1be8804d69549
+date: 2025-10-11T15:13:18+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Fix regression where nvim theme and color palette is working
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
