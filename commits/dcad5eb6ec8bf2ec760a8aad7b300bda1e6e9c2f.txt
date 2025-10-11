@@ -1,0 +1,31 @@
+repository: serhii/jane-theme-tool
+commit: dcad5eb6ec8bf2ec760a8aad7b300bda1e6e9c2f
+date: 2025-10-11T16:45:13+02:00
+author: bjarneo <bjarneo@users.noreply.github.com>
+branches: main
+
+message:
+Responsive wallpaper grid (#10)
+* Dynamic column and sizing based on screen size
+
+* Make the wallpaper grid responsive
+
+* Clean up responsive column
+
+* Create well documented constants for easier maintainability
+
+* Adjust feedback from GH copilot
+
+* Make the grid calculations more efficient
+
+Add caching
+
+* Poll each second
+
+* This will ensure cleanup executes once
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
