@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 086a619016476030c7a80eb3268c8b7897f51a76
+date: 2025-10-11T08:59:44+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add a delete button for the gtk themes
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
