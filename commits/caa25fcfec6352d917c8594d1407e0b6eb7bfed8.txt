@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: caa25fcfec6352d917c8594d1407e0b6eb7bfed8
+date: 2025-10-11T10:22:30+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Set fixed height for scroll windows in the sidebar
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
