@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 44ecbaae83992f1ea5ec7b09a346f45b320d7b97
+date: 2025-10-11T16:53:31+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Restructure the palette from a single color
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
