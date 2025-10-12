@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 94e97027f56105cfaaad1942b3a95615e769720f
+date: 2025-10-12T08:26:20+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Double click the slider to reset the slide
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
