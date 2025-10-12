@@ -1,0 +1,23 @@
+repository: serhii/jane-theme-tool
+commit: 34cc32a707c8baf4a9de427da8ee3ef2cfaf465b
+date: 2025-10-12T11:24:37+02:00
+author: bjarneo <bjarneo@users.noreply.github.com>
+branches: main
+
+message:
+Cherry-picker (#12)
+* Add wallpaper color picker
+
+* Improve the color picker
+
+* Hide cursor while selecting color
+
+* Remove the fit button
+
+* Optimize wallpaper picker high-zoom rendering, hide cursor, remove fit button
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
