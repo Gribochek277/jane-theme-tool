@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: daaaf44a8980a382fadf348a7634180f74ed3853
+date: 2025-10-12T12:34:02+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Enable right click to drag the wallpaper/canvas gesture
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
