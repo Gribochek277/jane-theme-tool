@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 07a14e6e4c9eafc6bb928273cae288fef195a32e
+date: 2025-10-12T08:40:40+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Persist the wallpaper settings
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
