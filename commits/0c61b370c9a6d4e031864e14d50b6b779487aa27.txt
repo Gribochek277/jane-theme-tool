@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 0c61b370c9a6d4e031864e14d50b6b779487aa27
+date: 2025-10-12T11:49:10+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Manual type adjustments to the color adjustment
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
