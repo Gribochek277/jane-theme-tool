@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: f8ded33a168029942cba90f07cda55da1abc163b
+date: 2025-10-12T11:43:59+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Ensure the sliders have equal size
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
