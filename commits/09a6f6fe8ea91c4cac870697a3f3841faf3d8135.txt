@@ -1,0 +1,15 @@
+repository: serhii/jane-theme-tool
+commit: 09a6f6fe8ea91c4cac870697a3f3841faf3d8135
+date: 2025-10-13T08:32:36+02:00
+author: bjarneo <bjarneo@users.noreply.github.com>
+branches: main
+
+message:
+Revise Omarchy description in README
+Updated README to reflect changes in Omarchy description and installation instructions.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
