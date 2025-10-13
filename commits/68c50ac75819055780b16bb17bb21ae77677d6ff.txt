@@ -1,0 +1,15 @@
+repository: serhii/jane-theme-tool
+commit: 68c50ac75819055780b16bb17bb21ae77677d6ff
+date: 2025-10-13T08:33:18+02:00
+author: bjarneo <bjarneo@users.noreply.github.com>
+branches: main
+
+message:
+Remove UI customization instructions for Aether
+Removed section on customizing Aether's UI from README.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
