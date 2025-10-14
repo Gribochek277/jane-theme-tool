@@ -1,0 +1,23 @@
+repository: serhii/jane-theme-tool
+commit: e89a20330bf27274265738869bea67810e5f79a3
+date: 2025-10-14T19:37:28+02:00
+author: bjarneo <bjarneo@users.noreply.github.com>
+branches: main
+
+message:
+Experimental: Per-Application overrides (#13)
+* Add advanced app color overrides
+
+* Add a map for what the color is used for
+
+* Add the correct colors to the override fields
+
+* Update the count label correctly
+
+* DRY
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
