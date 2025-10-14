@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 80e2eef3dd7445db6b809435dba2fc6203701938
+date: 2025-10-14T21:05:55+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add a more complete override
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
