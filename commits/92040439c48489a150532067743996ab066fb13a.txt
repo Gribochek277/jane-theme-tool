@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 92040439c48489a150532067743996ab066fb13a
+date: 2025-10-16T17:13:48+02:00
+author: Poul Poulsen <hello@poul.dev>
+branches: main
+
+message:
+Add warp template (#14)
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
