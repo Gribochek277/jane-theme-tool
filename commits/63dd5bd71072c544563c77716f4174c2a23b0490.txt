@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 63dd5bd71072c544563c77716f4174c2a23b0490
+date: 2025-10-17T19:26:19+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Make the tabs more sane
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
