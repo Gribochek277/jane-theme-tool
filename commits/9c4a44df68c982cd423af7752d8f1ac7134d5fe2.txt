@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 9c4a44df68c982cd423af7752d8f1ac7134d5fe2
+date: 2025-10-17T13:23:38+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add cli flag to open a wallpaper in Aether directly from the terminal
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
