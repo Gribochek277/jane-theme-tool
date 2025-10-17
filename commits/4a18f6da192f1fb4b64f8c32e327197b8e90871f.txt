@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 4a18f6da192f1fb4b64f8c32e327197b8e90871f
+date: 2025-10-17T19:20:45+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add local wallpaper folder
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
