@@ -1,0 +1,51 @@
+repository: serhii/jane-theme-tool
+commit: 8126b5d49f2490a2dcb59a9a7bce5f8a2aef7ed6
+date: 2025-10-18T13:53:33+02:00
+author: bjarneo <bjarneo@users.noreply.github.com>
+branches: main
+
+message:
+Add a wallpaper editor (#15)
+* Add initial wallpaper editor
+
+* Make the css filters and imagemagick work perfect together
+
+* Remove the old ones
+
+* Ensure to use magick, and transform the filters correctly
+
+* Map the css blur and magick to be as close as possible
+
+* Refactor
+
+* Use the same window and not a modal for the editor
+
+* Move reset to the top next to apply
+
+* Add custom svg, and rearrange buttons
+
+* Align sepia from css and magick
+
+* Move the edit button to a better placement
+
+* Clear the cache and create new files for each wp edited
+
+* Make the preview larger
+
+* Ensure reset for new images
+
+* Update CLAUDE
+
+* Format
+
+* Remove redundant set file to null
+
+* Do not remove processed wallpapers
+
+* Update claude
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
