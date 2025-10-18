@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: d6c8e35713882047b215ce4fa82bfb032e5d3dc6
+date: 2025-10-18T22:35:18+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Make it easier to see the selected shade
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
