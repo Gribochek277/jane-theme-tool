@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 7fd18629bf7e71e2e0e3abfff0d250b7f1ba27db
+date: 2025-10-18T22:40:03+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Use a brighter color for fg buttons
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
