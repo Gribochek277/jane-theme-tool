@@ -1,0 +1,47 @@
+repository: serhii/jane-theme-tool
+commit: 51255697d8439461710d535fdc8acc21654f660d
+date: 2025-10-19T12:51:11+02:00
+author: bjarneo <bjarneo@users.noreply.github.com>
+branches: main
+
+message:
+Rewrite the Wallpaper Editor (#17)
+* Add exposure
+
+* Rewrite to use imagemagick directly with jpg and smaller preview images for performance, this ensures a 1:1 from the preview to the output
+
+* Update blur and soft
+
+* Add more filters
+
+* Move exposure
+
+* Make the grain more subtle
+
+* Add more presets
+
+* Ensure the color picker returns the correct color
+
+* Ensure better UX for the wallpaper line
+
+* Add documentation
+
+* Add additional creative filters
+
+* Format
+
+* Ensure blur is using percentage
+
+* Double click to reset each slider
+
+* Set the same width for all sliders
+
+* Document and move magic numbers to constants
+
+* Add pixelate
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
