@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 3498b3087fe10d90d75860610782be0f692028b1
+date: 2025-10-19T19:07:34+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Reset custom overrides on blueprint change
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
