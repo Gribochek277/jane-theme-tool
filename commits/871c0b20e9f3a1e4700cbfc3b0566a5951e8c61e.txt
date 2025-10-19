@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 871c0b20e9f3a1e4700cbfc3b0566a5951e8c61e
+date: 2025-10-19T19:14:17+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Remove double exposure
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
