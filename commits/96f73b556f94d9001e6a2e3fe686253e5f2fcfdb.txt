@@ -1,0 +1,33 @@
+repository: serhii/jane-theme-tool
+commit: 96f73b556f94d9001e6a2e3fe686253e5f2fcfdb
+date: 2025-10-20T18:20:31+02:00
+author: bjarneo <bjarneo@users.noreply.github.com>
+branches: main
+
+message:
+Replace pywal with a new ImageMagick color extraction, and custom algorithm. (#20)
+* Add initial new algo for color extraction
+
+* Improve the algo
+
+* Tweak the color selection algo
+
+* fix blueprint
+
+* Comment the pywal button
+
+* Tweak the algo, keep the colors close to what is present in the image
+
+* Remove pywal
+
+* Remove pywal
+
+* Remove commented code
+
+* Ensure reset button resets it all
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
