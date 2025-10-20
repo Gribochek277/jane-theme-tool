@@ -1,0 +1,17 @@
+repository: serhii/jane-theme-tool
+commit: 237dd419be76636982baecff6c0053e2d8cb1445
+date: 2025-10-20T16:29:00Z
+author: Saeed Vaziry <61919774+saeedvaziry@users.noreply.github.com>
+branches: main
+
+message:
+Add apply wallpaper button (#18)
+* Add apply wallpaper button
+
+* change label
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
