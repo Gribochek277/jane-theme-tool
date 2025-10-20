@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 8429cd477a83af30c8de32e864ad2edcc8cce6c0
+date: 2025-10-20T18:35:16+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Refactor symlink & sway restart into util & service
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
