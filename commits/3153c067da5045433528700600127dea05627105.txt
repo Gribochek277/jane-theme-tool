@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 3153c067da5045433528700600127dea05627105
+date: 2025-10-20T18:13:09+05:30
+author: Amit <139481531+vyrx-dev@users.noreply.github.com>
+branches: main
+
+message:
+gruvbox-material dark hard (#24)
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
