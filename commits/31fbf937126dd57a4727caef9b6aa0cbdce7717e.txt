@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 31fbf937126dd57a4727caef9b6aa0cbdce7717e
+date: 2025-10-20T20:58:24+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Optimize BlueprintManagerWindow with caching, batched thumbnail loading, and CSS classes to eliminate lag when opening
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
