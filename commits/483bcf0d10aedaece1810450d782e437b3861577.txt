@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 483bcf0d10aedaece1810450d782e437b3861577
+date: 2025-10-20T21:25:27+05:30
+author: Amit <139481531+vyrx-dev@users.noreply.github.com>
+branches: main
+
+message:
+neovim plugin for gruvbox-material (#27)
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
