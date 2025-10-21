@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 9a0b4019dc61a76cbc6ac75d764ef90d5762008f
+date: 2025-10-21T06:53:49+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+If vencord is enabled, copy the css to the theme folder
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
