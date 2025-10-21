@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 8e460cf7a5ad54dd7be7f45a122edb483b48cdc5
+date: 2025-10-21T18:28:20+02:00
+author: bjarneo <bjarneo@users.noreply.github.com>
+branches: main
+
+message:
+Add vscode theme generation (#31)
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
