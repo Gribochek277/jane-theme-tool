@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 085849f3578f8d2a7ce781f990ea5fe8f30f42be
+date: 2025-10-22T21:21:08+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Introduce a clear button which wipes the Aether Omarchy theme files
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
