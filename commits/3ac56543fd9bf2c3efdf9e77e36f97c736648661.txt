@@ -1,0 +1,19 @@
+repository: serhii/jane-theme-tool
+commit: 3ac56543fd9bf2c3efdf9e77e36f97c736648661
+date: 2025-10-22T21:10:17+02:00
+author: bjarneo <bjarneo@users.noreply.github.com>
+branches: main
+
+message:
+Refactor (#32)
+* Update claude with principles
+
+* Refactor
+
+* Clear app overrides
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
