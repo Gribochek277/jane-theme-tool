@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 9c4af0629411bed7e646d7f7f71dbe944159e18f
+date: 2025-10-22T20:38:43+02:00
+author: Saeed Vaziry <61919774+saeedvaziry@users.noreply.github.com>
+branches: main
+
+message:
+add group border to hyprland template (#37)
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
