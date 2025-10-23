@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 2c4fa17c7fbbfd12836d19ccf1219a3ce81ea32c
+date: 2025-10-23T21:01:18+02:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Create the wallpapers directory if not exists
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
