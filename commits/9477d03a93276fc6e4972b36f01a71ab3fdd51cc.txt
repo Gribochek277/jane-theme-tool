@@ -1,0 +1,19 @@
+repository: serhii/jane-theme-tool
+commit: 9477d03a93276fc6e4972b36f01a71ab3fdd51cc
+date: 2025-10-26T20:33:47+01:00
+author: bjarneo <bjarneo@users.noreply.github.com>
+branches: main
+
+message:
+Add shaders (#42)
+* Add shaders using hyprshade
+
+* Delete a few shaders
+
+* Fix nit
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
