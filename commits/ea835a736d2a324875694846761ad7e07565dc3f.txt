@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: ea835a736d2a324875694846761ad7e07565dc3f
+date: 2025-10-31T17:51:04+01:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Ensure blueprint apply work
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
