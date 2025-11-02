@@ -1,0 +1,33 @@
+repository: serhii/jane-theme-tool
+commit: 88e11df9539a61c2363ea84caafa6141f8dd3dc2
+date: 2025-11-02T18:58:40+01:00
+author: Saeed Vaziry <61919774+saeedvaziry@users.noreply.github.com>
+branches: main
+
+message:
+Aether CLI (#44)
+* cli mvp
+
+* structure commands and add walker options
+
+* use gjs command options instead
+
+* simplify the code
+
+* line end
+
+* line end
+
+* fix CodeQL
+
+* update readme
+
+* remove walker feature
+
+* remove install and menu from readme
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
