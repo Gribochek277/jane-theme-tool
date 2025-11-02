@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: de99986c38a5a7d9e2a2b73fdab8e772d1ce14d6
+date: 2025-11-02T22:03:30+01:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Refactor the blueprint CLI
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
