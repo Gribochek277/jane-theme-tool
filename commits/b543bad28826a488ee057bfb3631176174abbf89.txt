@@ -1,0 +1,15 @@
+repository: serhii/jane-theme-tool
+commit: b543bad28826a488ee057bfb3631176174abbf89
+date: 2025-11-04T10:32:24+01:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add a fsociety shader
+This shader is 100% AI generated
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
