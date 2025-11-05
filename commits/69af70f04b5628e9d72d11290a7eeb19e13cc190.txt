@@ -1,0 +1,50 @@
+repository: serhii/jane-theme-tool
+commit: 69af70f04b5628e9d72d11290a7eeb19e13cc190
+date: 2025-11-05T07:12:02+01:00
+author: bjarneo <bjarneo@users.noreply.github.com>
+branches: main
+
+message:
+Add wallhaven and favorites wallpapers to additional images (#50)
+* Add wallhaven and favorites wallpapers to additional images
+
+This commit implements the ability to add wallpapers from Wallhaven,
+Local, and Favorites browsers to the additional images section, not
+just as the main wallpaper.
+
+Changes:
+- WallpaperCard: Added new "Add to additional images" button with
+  list-add-symbolic icon next to the favorite button
+- AdditionalImagesSection: Added addImage() and addWallhavenImage()
+  methods for programmatically adding images with duplicate detection
+- WallpaperBrowser: Added 'add-to-additional-images' signal and
+  connected it to the new button callback
+- LocalWallpaperBrowser: Added 'add-to-additional-images' signal for
+  local wallpaper support
+- FavoritesView: Added 'add-to-additional-images' signal with support
+  for both wallhaven and local favorites
+- PaletteEditor: Connected all browser signals to AdditionalImagesSection
+  with appropriate handlers for wallhaven downloads vs local paths
+
+Features:
+- Click "+" icon on any wallpaper card to add it to additional images
+- Wallhaven images are automatically downloaded to cache before adding
+- Duplicate detection prevents adding the same image twice
+- Toast notifications provide user feedback
+- Works seamlessly with favorites from all sources
+
+* Fix ToastOverlay warning by removing toast notifications from AdditionalImagesSection
+
+Replaced showToast() calls with console.log() to avoid warnings about
+missing ToastOverlay in widget hierarchy. Visual feedback from seeing
+the image appear in the grid is sufficient user feedback.
+
+---------
+
+Co-authored-by: Claude <noreply@anthropic.com>
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
