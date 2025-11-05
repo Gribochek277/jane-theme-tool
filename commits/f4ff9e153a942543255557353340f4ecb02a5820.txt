@@ -1,0 +1,24 @@
+repository: serhii/jane-theme-tool
+commit: f4ff9e153a942543255557353340f4ecb02a5820
+date: 2025-11-05T16:45:44+01:00
+author: bjarneo <bjarneo@users.noreply.github.com>
+branches: main
+
+message:
+Implement endless scroll for wallhaven wallpaper pagination (#54)
+- Remove pagination controls (prev/next buttons and page label)
+- Add infinite scroll detection when user scrolls near bottom
+- Automatically load and append next page of wallpapers on scroll
+- Add loading state management to prevent concurrent requests
+- Reset page state when performing new search
+- Update all search triggers to reset pagination state
+
+Closes #54
+
+Co-authored-by: Claude <noreply@anthropic.com>
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
