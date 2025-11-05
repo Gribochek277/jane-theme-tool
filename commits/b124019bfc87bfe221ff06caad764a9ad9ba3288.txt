@@ -1,0 +1,49 @@
+repository: serhii/jane-theme-tool
+commit: b124019bfc87bfe221ff06caad764a9ad9ba3288
+date: 2025-11-05T15:55:01+01:00
+author: bjarneo <bjarneo@users.noreply.github.com>
+branches: main
+
+message:
+Add menu on right click, color, to copy hex value (#52)
+* Add right-click copy functionality to color palette
+
+Enables users to easily copy hex colors from the palette grid:
+- Right-click any color swatch to open context menu
+- Select "Copy Hex Color" to copy to clipboard
+- Toast notification confirms successful copy with color value and name
+- Updated tooltip to indicate right-click to copy feature
+- Maintains existing click and lock functionality
+
+Implementation follows GTK patterns with Gtk.Popover menu and
+Gdk.Display clipboard API, includes proper JSDoc documentation.
+
+* Fix clipboard API for GTK4 compatibility
+
+Replace deprecated set_text() with GTK4's ContentProvider API:
+- Import GObject for value creation
+- Create GObject.Value with TYPE_STRING
+- Use Gdk.ContentProvider.new_for_value()
+- Call clipboard.set_content() with provider
+
+This fixes the "clipboard.set_text is not a function" error.
+
+* Add ToastOverlay to window hierarchy for notifications
+
+Wraps the main toolbar view in an Adw.ToastOverlay to enable
+toast notifications throughout the app. This fixes the
+"No ToastOverlay found in widget hierarchy" warning when
+copying colors from the palette.
+
+The ToastOverlay is now accessible from any widget in the app
+through the standard widget hierarchy traversal.
+
+---------
+
+Co-authored-by: Claude <noreply@anthropic.com>
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
