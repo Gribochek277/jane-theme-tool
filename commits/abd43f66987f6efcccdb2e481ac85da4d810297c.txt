@@ -1,0 +1,95 @@
+repository: serhii/jane-theme-tool
+commit: abd43f66987f6efcccdb2e481ac85da4d810297c
+date: 2025-11-05T16:36:04+01:00
+author: bjarneo <bjarneo@users.noreply.github.com>
+branches: main
+
+message:
+Add shade confirmation countdown  (#53)
+* Add safety countdown confirmation dialog for filter application
+
+Implements a 60-second countdown confirmation dialog after applying wallpaper
+filters, preventing users from getting stuck with filters that make the UI
+unusable (e.g., extreme CRT warping, heavy blur, inverted colors).
+
+Similar to display resolution confirmation dialogs in most operating systems.
+
+Features:
+- Live countdown timer showing remaining seconds (60s default)
+- "Keep Changes" button (Enter key) to confirm filtered wallpaper
+- "Revert" button (Escape key) to restore original wallpaper
+- Automatic revert if user doesn't respond within timeout period
+- Proper cleanup of timer resources on dialog close
+
+Implementation:
+- New component: FilterConfirmationDialog (Adw.MessageDialog subclass)
+- Uses GLib.timeout_add_seconds for countdown with proper cleanup
+- Integrates into WallpaperEditor._onApplyClicked() flow
+- Shows dialog after processing, before emitting wallpaper-applied signal
+- Promise-based API for clean async/await integration
+
+User Flow:
+1. User applies filters in WallpaperEditor
+2. Filters are processed and applied to preview
+3. Confirmation dialog appears with countdown
+4. User confirms → processed wallpaper is applied to palette
+5. User reverts or timeout → original wallpaper is restored
+
+Fixes: Getting stuck with unusable filter combinations
+Resolves: #issue (user reported getting stuck with CRT warping filter)
+
+* Move confirmation dialog from WallpaperEditor to ShaderManager
+
+After user feedback, the 60-second countdown confirmation dialog has been
+moved from wallpaper filter application to shader toggle operations. This
+better addresses the core use case of preventing users from getting stuck
+with unusable shader effects (CRT warping, extreme visual distortions).
+
+Changes:
+- ShaderManager now shows confirmation dialog when enabling shaders
+- Shader applies immediately so user can see the effect
+- Confirmation dialog appears with 60-second countdown
+- If confirmed: shader stays enabled
+- If reverted or timeout: shader turns off, switch resets
+- No confirmation when disabling shaders (always safe)
+
+Implementation details:
+- Added FilterConfirmationDialog import to ShaderManager
+- Modified _toggleShader to be async and handle confirmation flow
+- Added _toggleShaderOnWithConfirmation for shader enable with confirmation
+- Added _toggleShaderOff for simple shader disable (no confirmation)
+- Added _updateSwitchState helper to update switch without triggering signals
+- Added _showConfirmationDialog to show the countdown dialog
+
+WallpaperEditor changes:
+- Removed FilterConfirmationDialog import
+- Reverted _onApplyClicked to original behavior (no confirmation)
+- Removed _showConfirmationDialog method
+- Updated documentation to remove confirmation references
+
+Documentation updates:
+- Added ShaderManager section to CLAUDE.md with confirmation feature
+- Added Shader Manager Signal Flow section
+- Removed Safety Confirmation section from WallpaperEditor docs
+- Updated architecture documentation
+
+User Experience:
+1. User toggles shader switch to ON
+2. Shader applies immediately to screen
+3. Confirmation dialog appears: "Keep Filter Changes?"
+4. User has 60 seconds to confirm (Enter) or revert (Escape)
+5. Auto-reverts if no response within timeout
+6. Previous shader state restored if reverted
+
+Fixes: User getting stuck with CRT warping and other extreme shaders
+Resolves: Feedback to apply confirmation on shader toggle, not wallpaper apply
+
+---------
+
+Co-authored-by: Claude <noreply@anthropic.com>
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
