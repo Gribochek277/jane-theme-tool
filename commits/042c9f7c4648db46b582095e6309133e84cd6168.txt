@@ -1,0 +1,27 @@
+repository: serhii/jane-theme-tool
+commit: 042c9f7c4648db46b582095e6309133e84cd6168
+date: 2025-11-06T18:43:26+01:00
+author: bjarneo <bjarneo@users.noreply.github.com>
+branches: main
+
+message:
+Fix: Clear additional images when switching to blueprint without them (#55)
+When loading a blueprint that doesn't have additionalImages defined, the
+previous additional images would remain visible. This commit ensures that
+additional images are always reset when loading a blueprint, and only
+populated if the blueprint contains them.
+
+Changes:
+- Added else clause to reset additional images when blueprint lacks them
+- Ensures clean state when switching between blueprints
+- Prevents stale additional images from previous blueprint
+
+Fixes blueprint switching behavior for additional images.
+
+Co-authored-by: Claude <noreply@anthropic.com>
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
