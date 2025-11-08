@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 2969b88ed31c944ee35d5af8533a147d3d8f57f3
+date: 2025-11-08T21:37:31+01:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Fix WallpaperEditor RGBA to JPEG conversion and preview base validation
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
