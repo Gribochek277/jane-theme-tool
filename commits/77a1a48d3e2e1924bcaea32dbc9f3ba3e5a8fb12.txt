@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 77a1a48d3e2e1924bcaea32dbc9f3ba3e5a8fb12
+date: 2025-11-11T18:41:23+01:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add search box to the blueprint widget
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
