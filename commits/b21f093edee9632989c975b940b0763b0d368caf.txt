@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: b21f093edee9632989c975b940b0763b0d368caf
+date: 2025-11-11T19:24:58+01:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Clear LD_PRELOAD to prevent layer-shell conflicts with waybar in widget mode
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
