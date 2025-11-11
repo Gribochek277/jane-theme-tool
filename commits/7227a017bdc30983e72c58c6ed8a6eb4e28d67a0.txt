@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 7227a017bdc30983e72c58c6ed8a6eb4e28d67a0
+date: 2025-11-11T23:07:09+05:30
+author: Adil Haneef <99606693+A0D1I2L3@users.noreply.github.com>
+branches: main
+
+message:
+Update gtk.css (#61)
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
