@@ -1,0 +1,23 @@
+repository: serhii/jane-theme-tool
+commit: 33ee59978a7b6739be05713ce1c84b1a57319c4b
+date: 2025-11-11T18:06:27+01:00
+author: bjarneo <bjarneo@users.noreply.github.com>
+branches: main
+
+message:
+Add more color extraction patterns (#59)
+* Add a monochromatic extract button
+
+* Add pastelle
+
+* Add analogous
+
+* Change wording
+
+* Remove unused color generations
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
