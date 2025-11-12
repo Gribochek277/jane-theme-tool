@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: e1a21666cfc59644a1aafa839a6403f12086f790
+date: 2025-11-12T08:20:22+01:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add material color extraction
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
