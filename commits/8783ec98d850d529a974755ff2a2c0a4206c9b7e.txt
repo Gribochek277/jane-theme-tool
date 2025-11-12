@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 8783ec98d850d529a974755ff2a2c0a4206c9b7e
+date: 2025-11-12T07:32:22+01:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Make auto theme generation possible from the CLI with extraction & light mode
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
