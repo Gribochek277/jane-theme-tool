@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 9091f616550aa388765caf314b72aa492d8c647c
+date: 2025-11-15T18:04:13+01:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add different shader modes
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
