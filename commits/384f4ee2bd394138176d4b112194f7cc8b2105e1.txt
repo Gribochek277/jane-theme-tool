@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 384f4ee2bd394138176d4b112194f7cc8b2105e1
+date: 2025-11-16T20:40:43+01:00
+author: Bjarne Oeverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add psyntax shaders
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
