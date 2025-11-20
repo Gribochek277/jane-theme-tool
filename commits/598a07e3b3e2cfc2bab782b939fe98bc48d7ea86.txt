@@ -1,0 +1,23 @@
+repository: serhii/jane-theme-tool
+commit: 598a07e3b3e2cfc2bab782b939fe98bc48d7ea86
+date: 2025-11-20T02:06:03-05:00
+author: zero <zero@composer.group>
+branches: main
+
+message:
+Added gated purity filter boxes (#62)
+* feat: add purity settings filterboxes
+
+* fix: state
+
+* feat: gate purity behind a settings flag
+
+* fix: categories separator visibility on disabled purity setting
+
+* feat: adjust title
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
