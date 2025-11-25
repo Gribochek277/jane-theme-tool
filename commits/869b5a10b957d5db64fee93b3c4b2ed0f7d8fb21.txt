@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 869b5a10b957d5db64fee93b3c4b2ed0f7d8fb21
+date: 2025-11-25T18:59:01+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Parse aether:// protocol URLs to extract blueprint URL from query parameter
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
