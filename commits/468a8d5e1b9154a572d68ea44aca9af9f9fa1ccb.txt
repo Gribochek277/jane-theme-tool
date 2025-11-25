@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 468a8d5e1b9154a572d68ea44aca9af9f9fa1ccb
+date: 2025-11-25T18:23:31+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add aether:// protocol handler for one-click blueprint imports from web
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
