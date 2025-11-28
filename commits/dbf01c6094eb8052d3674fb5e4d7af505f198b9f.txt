@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: dbf01c6094eb8052d3674fb5e4d7af505f198b9f
+date: 2025-11-28T19:41:18+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Activate per application overrides by default
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
