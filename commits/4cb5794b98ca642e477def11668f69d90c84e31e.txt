@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 4cb5794b98ca642e477def11668f69d90c84e31e
+date: 2025-11-30T08:53:42+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add support for user template overrides in ~/aether-templates and document variable system variables
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
