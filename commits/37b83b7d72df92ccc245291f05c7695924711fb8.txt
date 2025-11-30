@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 37b83b7d72df92ccc245291f05c7695924711fb8
+date: 2025-11-30T15:40:08+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Use colorful border
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
