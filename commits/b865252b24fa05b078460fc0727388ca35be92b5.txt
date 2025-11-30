@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: b865252b24fa05b078460fc0727388ca35be92b5
+date: 2025-11-30T15:34:22+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Reset app overrides when the wallpaper is changed
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
