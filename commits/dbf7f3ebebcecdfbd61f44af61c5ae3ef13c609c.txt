@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: dbf7f3ebebcecdfbd61f44af61c5ae3ef13c609c
+date: 2025-11-30T16:09:37+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add theme scheduler for automatic time-based theme switching via systemd
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
