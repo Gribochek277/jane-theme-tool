@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 9d180a4bf0a39c70b912a5dbb54cfc0fa7948059
+date: 2025-11-30T15:33:06+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Reset the adjustments on palette change, or wallpaper switch
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
