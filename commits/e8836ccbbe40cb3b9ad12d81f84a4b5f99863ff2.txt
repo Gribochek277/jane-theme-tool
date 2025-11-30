@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: e8836ccbbe40cb3b9ad12d81f84a4b5f99863ff2
+date: 2025-11-30T13:22:50+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Refactor to custom apps with destination and post apply scripts
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
