@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: d69eff7229ef768b4e02246eff692938f90a2add
+date: 2025-11-30T15:28:55+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Fixk the load favorites bug
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
