@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 518cd8ea9779ecf41fd92c97895d2cb205c06c35
+date: 2025-12-06T22:24:43+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Store theme in ~/.config/aether/theme with symlink to omarchy, add standalone mode detection and docs
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
