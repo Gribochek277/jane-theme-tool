@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: c5616216e83cfff2e205452b7b8b20ad8650b385
+date: 2025-12-19T13:04:34+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Refactor 27 components to use SPACING and GRID constants from ui-constants.js
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
