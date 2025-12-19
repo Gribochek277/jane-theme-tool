@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 6676714c4e68256d6338cce613a9ba6a7042c541
+date: 2025-12-19T12:16:25+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Refactor SettingsSidebar, BlueprintsView, FilterControls, and PresetGrid to use ui-builders (createSwitchRow, createButtonRow, createToolbar, createLinkRow, createWrapperRow)
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
