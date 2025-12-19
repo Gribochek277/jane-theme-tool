@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 0d6331a4f60ab7dd74ab2b7435f86f79a02f4e68
+date: 2025-12-19T16:10:46+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add better error handling for publishing to aether.no
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
