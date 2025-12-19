@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: bb5a2ec7b5c9534fb54a6922ad0a6c19e66cfcd5
+date: 2025-12-19T09:58:22+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add new UI builders (createInfoRow, createLinkRow, createToolbar, createIconButton, createSearchEntry) and refactor SettingsSidebar/BlueprintsView to use them
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
