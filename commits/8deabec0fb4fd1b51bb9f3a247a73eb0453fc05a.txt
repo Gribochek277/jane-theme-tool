@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 8deabec0fb4fd1b51bb9f3a247a73eb0453fc05a
+date: 2025-12-19T14:43:42+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Split main.js into AetherApplication and AetherWindow modules
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
