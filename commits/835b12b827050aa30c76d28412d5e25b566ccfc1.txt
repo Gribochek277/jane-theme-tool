@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 835b12b827050aa30c76d28412d5e25b566ccfc1
+date: 2025-12-19T15:17:26+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Migrate components to use centralized ThemeState for state management
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
