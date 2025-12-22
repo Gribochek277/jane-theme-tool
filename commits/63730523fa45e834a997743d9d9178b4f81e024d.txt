@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 63730523fa45e834a997743d9d9178b4f81e024d
+date: 2025-12-22T11:00:23+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Fix the neovim preset selection
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
