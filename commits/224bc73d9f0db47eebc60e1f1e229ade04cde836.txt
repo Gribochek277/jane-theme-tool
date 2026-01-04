@@ -1,0 +1,30 @@
+repository: serhii/jane-theme-tool
+commit: 224bc73d9f0db47eebc60e1f1e229ade04cde836
+date: 2026-01-04T22:03:14+01:00
+author: bjarneo <bjarneo@users.noreply.github.com>
+branches: main
+
+message:
+Implement colors.toml for Aether templates (#73)
+* Add colors.toml template for omarchy compatibility
+
+Adds a new template file that generates colors.toml in the omarchy format,
+enabling Aether themes to work with the new omarchy templating system
+introduced in basecamp/omarchy#4053.
+
+The template includes:
+- Accent colors (accent, active_border_color, active_tab_background)
+- Cursor and selection colors
+- All 16 ANSI colors (color0-color15)
+
+* Remove header comments from colors.toml
+
+---------
+
+Co-authored-by: Claude <noreply@anthropic.com>
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
