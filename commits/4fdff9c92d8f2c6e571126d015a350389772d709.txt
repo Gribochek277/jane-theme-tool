@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 4fdff9c92d8f2c6e571126d015a350389772d709
+date: 2026-01-12T21:03:41+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Fix app color overrides not being applied by syncing to ThemeState
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
