@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 443e2a93ce8b7e2dcf7d0fa52945d9855b65f282
+date: 2026-01-13T19:27:11+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Fix blueprint save/load for adjustments and app overrides
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
