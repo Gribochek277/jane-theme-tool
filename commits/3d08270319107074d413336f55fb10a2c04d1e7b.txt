@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 3d08270319107074d413336f55fb10a2c04d1e7b
+date: 2026-01-13T21:12:35+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Change the UX of the BP widget
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
