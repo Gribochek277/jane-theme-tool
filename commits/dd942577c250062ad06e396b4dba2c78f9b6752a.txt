@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: dd942577c250062ad06e396b4dba2c78f9b6752a
+date: 2026-01-17T18:57:39+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add Omarchy themes browser to Themes tab
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
