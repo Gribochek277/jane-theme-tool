@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 679a6f9d7dc3f4c16ceab55640a52162a8d98618
+date: 2026-01-17T14:54:39+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Reduce the claude size
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
