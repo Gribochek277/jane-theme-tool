@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: e95a0a8e9fbe10fb4a67fd99e0f601e1cd591139
+date: 2026-01-17T14:55:53+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Remove the auto vencord creation, use custom apps
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
