@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 6abc529577e6e4f72be2ecce6c8b2c55675f86ef
+date: 2026-01-17T17:00:11+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add the omarchy theme hook to complementary projects
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
