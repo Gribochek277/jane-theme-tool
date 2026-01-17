@@ -1,0 +1,15 @@
+repository: serhii/jane-theme-tool
+commit: fe7dd8124bd2e6c41e320bb0eb9624b244421cfa
+date: 2026-01-17T14:30:20+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add full support for import and use of the colors.toml
+This includes the cli, import from ui, and override the colors
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
