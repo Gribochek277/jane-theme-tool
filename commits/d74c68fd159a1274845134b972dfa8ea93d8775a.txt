@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: d74c68fd159a1274845134b972dfa8ea93d8775a
+date: 2026-01-17T22:38:09+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add batch processing of wallpapers
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
