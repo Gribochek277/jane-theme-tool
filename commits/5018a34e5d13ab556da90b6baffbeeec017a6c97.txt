@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 5018a34e5d13ab556da90b6baffbeeec017a6c97
+date: 2026-01-17T17:51:57+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add sorting, grid size toggle, multi-select, context menu, and subfolder support to LocalWallpaperBrowser
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
