@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 696fe57124343ddd27a5056870b366f86a6d71e0
+date: 2026-01-17T18:31:12+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Increase the height for the image preview
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
