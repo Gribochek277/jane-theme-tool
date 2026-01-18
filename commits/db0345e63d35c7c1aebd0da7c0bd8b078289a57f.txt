@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: db0345e63d35c7c1aebd0da7c0bd8b078289a57f
+date: 2026-01-18T19:39:40+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Better UI for the 1 2 3 steps
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
