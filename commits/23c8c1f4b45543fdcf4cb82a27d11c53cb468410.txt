@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 23c8c1f4b45543fdcf4cb82a27d11c53cb468410
+date: 2026-01-18T19:32:31+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Fix the multi select batch for local images
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
