@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 15f77abf49b6dbcdab4703739ddcced5d6db3a14
+date: 2026-01-31T10:17:57+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Remove the theme scheduler
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
