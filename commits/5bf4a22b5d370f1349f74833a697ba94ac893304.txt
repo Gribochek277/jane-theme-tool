@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 5bf4a22b5d370f1349f74833a697ba94ac893304
+date: 2026-02-02T18:29:38+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add Black/White point, Tint, shadows, highlights adjustments
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
