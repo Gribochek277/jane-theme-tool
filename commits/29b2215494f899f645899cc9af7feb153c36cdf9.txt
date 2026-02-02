@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 29b2215494f899f645899cc9af7feb153c36cdf9
+date: 2026-02-02T19:36:43+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Ensure apply themes from aethr.no works
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
