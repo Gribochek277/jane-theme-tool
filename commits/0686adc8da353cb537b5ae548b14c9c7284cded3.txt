@@ -1,0 +1,25 @@
+repository: serhii/jane-theme-tool
+commit: 0686adc8da353cb537b5ae548b14c9c7284cded3
+date: 2026-02-21T23:30:11-08:00
+author: OldJobobo <jsbrown7@gmail.com>
+branches: main
+
+message:
+Fix semantic foreground mapping to ANSI color7 across mappers (#80)
+* docs(base16): update extended color defaults to color7
+
+* docs(color-extraction): clarify color15 is bright white
+
+* cli(color-mapper): map foreground/cursor/selection bg to color7
+
+* color-synthesizer: map foreground/cursor/selection bg to color7
+
+* constants(colors): align defaults with color7 foreground mapping
+
+* theme-state: map foreground/cursor/selection bg to color7
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
