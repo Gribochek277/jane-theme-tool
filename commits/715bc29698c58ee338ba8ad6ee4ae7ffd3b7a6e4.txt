@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 715bc29698c58ee338ba8ad6ee4ae7ffd3b7a6e4
+date: 2026-02-23T09:03:14-08:00
+author: OldJobobo <jsbrown7@gmail.com>
+branches: main
+
+message:
+Export additional images with theme backgrounds (#81)
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
