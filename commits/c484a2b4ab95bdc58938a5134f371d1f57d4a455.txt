@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: c484a2b4ab95bdc58938a5134f371d1f57d4a455
+date: 2026-03-14T22:21:03+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Update the templates for neovim/vscode and auto-generate derived color shades
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
