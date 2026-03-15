@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: c9e993ba38ec8ead241280528de9ec57b7b700cf
+date: 2026-03-15T17:25:10+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add husky precommit with prettier
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
