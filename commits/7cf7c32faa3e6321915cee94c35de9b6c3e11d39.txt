@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 7cf7c32faa3e6321915cee94c35de9b6c3e11d39
+date: 2026-03-20T23:02:29+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Fix CodeQL alerts
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
