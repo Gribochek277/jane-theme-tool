@@ -1,0 +1,15 @@
+repository: serhii/jane-theme-tool
+commit: 517c3269af0618fadd567573f54808f57def6e93
+date: 2026-03-20T22:04:44+01:00
+author: bjarneo <bjarneo@users.noreply.github.com>
+branches: main
+
+message:
+Change asset link in README.md
+Updated the asset link in the README file.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
