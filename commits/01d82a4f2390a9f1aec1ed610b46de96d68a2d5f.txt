@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 01d82a4f2390a9f1aec1ed610b46de96d68a2d5f
+date: 2026-03-21T21:10:14+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Make it possible to build on mac
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
