@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 06d030fa2d5c3118cc53464ea92c6470e34f1ea4
+date: 2026-03-21T20:23:04+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Fix the base16 import
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
