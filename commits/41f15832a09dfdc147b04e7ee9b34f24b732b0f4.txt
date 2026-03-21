@@ -1,0 +1,15 @@
+repository: serhii/jane-theme-tool
+commit: 41f15832a09dfdc147b04e7ee9b34f24b732b0f4
+date: 2026-03-21T14:57:34+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add shift + c/v to copy paste hex values more easily.
+ctrl +k to open keymap
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
