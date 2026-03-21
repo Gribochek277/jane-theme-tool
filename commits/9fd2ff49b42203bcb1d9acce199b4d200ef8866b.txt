@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 9fd2ff49b42203bcb1d9acce199b4d200ef8866b
+date: 2026-03-21T21:31:18+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Remove macos build, for now
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
