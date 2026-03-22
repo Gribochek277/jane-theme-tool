@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 786646952b801ae283df833391a4952e4e080235
+date: 2026-03-22T21:08:22+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Stop aether-wp from eating GPU by capping framerate to 30fps, dropping audio decoding, and adding --stop/--cpu flags with proper layer surface cleanup
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
