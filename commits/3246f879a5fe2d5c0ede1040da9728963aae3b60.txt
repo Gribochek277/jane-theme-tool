@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 3246f879a5fe2d5c0ede1040da9728963aae3b60
+date: 2026-03-22T15:19:03+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add zoom in and zoom out
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
