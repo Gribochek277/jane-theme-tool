@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 27153898cb8b7fbbc4ded7f75390c96796f3e86a
+date: 2026-03-22T19:15:15+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Set up a http connection and stream videos so we dont load them into memory for the aether app
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
