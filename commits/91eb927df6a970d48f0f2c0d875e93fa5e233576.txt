@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 91eb927df6a970d48f0f2c0d875e93fa5e233576
+date: 2026-03-22T21:46:23+01:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add --stop/--cpu flags, PID file management, 24fps cap, proper layer surface cleanup, and native GIF rendering to aether-wp
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
