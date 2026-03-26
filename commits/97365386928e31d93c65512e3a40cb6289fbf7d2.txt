@@ -1,0 +1,24 @@
+repository: serhii/jane-theme-tool
+commit: 97365386928e31d93c65512e3a40cb6289fbf7d2
+date: 2026-03-26T12:48:30+01:00
+author: Luca Pattocchio <pattocchioluca@gmail.com>
+branches: main
+
+message:
+Add zellij template with .rgbs color format support (#91)
+Add a zellij.kdl theme template that uses space-separated RGB values
+for KDL color syntax (e.g., '255 128 0').
+
+Introduce {key.rgbs} variable format that converts hex colors to
+space-separated decimal RGB, alongside the existing comma-separated
+{key.rgb} format.
+
+- Add HexToRGBSpaceString() to internal/color/convert.go
+- Add {key.rgbs} handler to internal/template/engine.go
+- Add templates/zellij.kdl for Zellij terminal multiplexer theming
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
