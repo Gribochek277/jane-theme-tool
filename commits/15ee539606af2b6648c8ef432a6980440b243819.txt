@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 15ee539606af2b6648c8ef432a6980440b243819
+date: 2026-03-29T17:36:38+02:00
+author: Luca Pattocchio <pattocchioluca@gmail.com>
+branches: main
+
+message:
+Make Aether buildable on Debian/Ubuntu (#92)
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
