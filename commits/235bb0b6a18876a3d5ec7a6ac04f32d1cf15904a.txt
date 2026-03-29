@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 235bb0b6a18876a3d5ec7a6ac04f32d1cf15904a
+date: 2026-03-29T18:23:12+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Create a context aware menu bar
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
