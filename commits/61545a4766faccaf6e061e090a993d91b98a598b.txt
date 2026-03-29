@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 61545a4766faccaf6e061e090a993d91b98a598b
+date: 2026-03-29T18:11:22+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Update the blueprint save and deletion behaviour
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
