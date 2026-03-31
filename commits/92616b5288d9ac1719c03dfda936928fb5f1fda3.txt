@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 92616b5288d9ac1719c03dfda936928fb5f1fda3
+date: 2026-03-31T21:59:04+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Suppress deprecated gdk_pixbuf_animation warning
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
