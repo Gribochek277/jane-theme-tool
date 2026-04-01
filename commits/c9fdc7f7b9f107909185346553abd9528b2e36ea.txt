@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: c9fdc7f7b9f107909185346553abd9528b2e36ea
+date: 2026-04-01T10:27:48+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Make the theme/wallpaper slider a bit more compact
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
