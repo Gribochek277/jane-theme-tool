@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: ff4f89a68128187a5c005114805d30e0bb0cd2bd
+date: 2026-04-01T19:21:14+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Make slider widget a floating overlay instead of fullscreen on Hyprland
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
