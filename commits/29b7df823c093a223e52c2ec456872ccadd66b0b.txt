@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 29b7df823c093a223e52c2ec456872ccadd66b0b
+date: 2026-04-01T19:23:24+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+The slider will now appear cleanly
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
