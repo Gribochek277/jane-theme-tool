@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 27b3f27ab0a3dcaf9d9a4ffe49fce7624e2b2ea3
+date: 2026-04-01T19:36:48+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Set border_size 0 to the slider
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
