@@ -1,0 +1,17 @@
+repository: serhii/jane-theme-tool
+commit: 8ff9135ef9db3a0d689571ef0f0f96bbef885a4d
+date: 2026-04-02T20:15:59+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Viewport-aware slider preloading and edge fade gradients
+  Compute preload buffer dynamically from viewport width so all visible
+  cards have images ready on any screen size. Add left/right gradient
+  overlays to smoothly fade slider edges into the backdrop.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
