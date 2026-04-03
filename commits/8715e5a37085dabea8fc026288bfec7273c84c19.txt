@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 8715e5a37085dabea8fc026288bfec7273c84c19
+date: 2026-04-03T14:03:52+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Fix the screen size for the slider
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
