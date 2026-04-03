@@ -1,0 +1,25 @@
+repository: serhii/jane-theme-tool
+commit: d718768ceccc999a50d928188e98e1711f824ce5
+date: 2026-04-03T15:29:19+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add comprehensive CLI commands and IPC remote control
+25 new headless CLI commands for AI agent interoperability: color
+utilities, palette operations, blueprint management, inspection,
+wallpaper search, and favorites. All support --json output.
+
+IPC remote control via Unix domain socket (~/.config/aether/aether.sock)
+allows controlling the running GUI editor from the terminal — set colors,
+adjust sliders, extract palettes, apply themes, toggle light mode.
+Frontend listens for ipc-state-changed events to update in real-time.
+
+Backend state now syncs on ExtractColors so IPC commands operate on the
+current palette. Adjustments use a base palette to prevent compounding.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
