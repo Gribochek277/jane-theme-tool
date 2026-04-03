@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: a5cf34410a7118a03257d9b8ef662c58788f6cae
+date: 2026-04-03T22:51:29+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Allow widget flags to bypass single-instance check
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
