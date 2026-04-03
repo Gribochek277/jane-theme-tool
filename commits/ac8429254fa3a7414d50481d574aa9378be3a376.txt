@@ -1,0 +1,18 @@
+repository: serhii/jane-theme-tool
+commit: ac8429254fa3a7414d50481d574aa9378be3a376
+date: 2026-04-03T15:31:50+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add remote control docs and extend CLI reference
+New docs/remote-control.md covering IPC protocol, all editor commands,
+headless CLI commands, JSON output, socket details, and AI integration
+examples. Extended docs/cli.md with all 25 new command flags. Added
+link from README.md documentation table.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
