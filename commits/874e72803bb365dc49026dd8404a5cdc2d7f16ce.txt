@@ -1,0 +1,17 @@
+repository: serhii/jane-theme-tool
+commit: 874e72803bb365dc49026dd8404a5cdc2d7f16ce
+date: 2026-04-04T21:06:37+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Apply omarchy themes directly via omarchy-theme-set
+Instead of re-processing existing omarchy themes through Aether's
+template pipeline, apply them directly by running
+omarchy-theme-set <theme_name>.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
