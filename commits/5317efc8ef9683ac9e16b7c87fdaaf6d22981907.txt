@@ -1,0 +1,23 @@
+repository: serhii/jane-theme-tool
+commit: 5317efc8ef9683ac9e16b7c87fdaaf6d22981907
+date: 2026-04-04T17:01:05+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Fix aether-wp failing on 10-bit video and add GPU->CPU fallback
+The playbin flags were wrong: 0x61 was video+native-audio+native-video,
+not video+native-video+deinterlace as intended. The native-video flag
+prevented format conversion, so 10-bit video (I420_10LE) failed with
+gtksink which only handles 8-bit. Now GPU uses 0x241 (with native-video)
+and CPU uses 0x201 (without, allowing 10-bit to 8-bit conversion).
+
+Also adds automatic GPU to CPU fallback when gtkglsink fails to
+initialize OpenGL inside a gtk-layer-shell window, which happens on
+certain GPU/driver combinations.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
