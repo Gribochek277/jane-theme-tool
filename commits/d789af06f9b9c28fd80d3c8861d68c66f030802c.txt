@@ -1,0 +1,17 @@
+repository: serhii/jane-theme-tool
+commit: d789af06f9b9c28fd80d3c8861d68c66f030802c
+date: 2026-04-06T19:50:32+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add additional images support to blueprint load and apply
+Include additionalImages in ListBlueprints response so the frontend
+can restore them when loading a blueprint. Also restore them in
+LoadBlueprint and ApplyBlueprint with nil guards for old blueprints.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
