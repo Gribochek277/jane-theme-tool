@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: c6197f8a4bfde08ce9ece97a77fd04295e48c95e
+date: 2026-04-16T22:36:45+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Default GTK styling toggle to off for new installs
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
