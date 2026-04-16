@@ -1,0 +1,19 @@
+repository: serhii/jane-theme-tool
+commit: eb8301cd78b6a8e1a69ee1d32b65eedce97950e0
+date: 2026-04-16T22:03:23+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add palette-grade LUT to image editor and fix compare sizing
+- Pick theme colors + adjust strength to color-grade images using
+  the current colors.toml palette (luminance-preserving HSL colorize)
+- Auto-sort stops by luminance, render real LUT preview strip
+- Fix original/preview size mismatch by pinning width/height attributes
+- Click-hold on image to compare, rename button to Apply
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
