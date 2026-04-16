@@ -1,0 +1,18 @@
+repository: serhii/jane-theme-tool
+commit: 77223aa841781219f22e6971ff440f5eaaa0d76e
+date: 2026-04-16T22:33:01+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Replace hardcoded dark-mode colors with CSS variables for light mode support
+Replace ~78 hardcoded hex backgrounds and rgba(255,255,255,...) borders
+across 15 components with their CSS-variable Tailwind equivalents
+(bg-bg-primary, bg-bg-secondary, border-border, hover:bg-bg-hover, etc.)
+so the UI properly responds to the .light-mode class toggle.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
