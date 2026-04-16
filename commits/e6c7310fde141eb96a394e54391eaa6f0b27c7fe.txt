@@ -1,0 +1,17 @@
+repository: serhii/jane-theme-tool
+commit: e6c7310fde141eb96a394e54391eaa6f0b27c7fe
+date: 2026-04-16T23:05:00+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Scale blur radius to match preview and export, increase blur intensity
+Blur and oil paint radii now scale by spatialScale so the 1200px
+preview matches the full-res export. Increased blur base from /10
+to /4 for a more usable intensity range.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
