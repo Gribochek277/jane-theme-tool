@@ -1,0 +1,19 @@
+repository: serhii/jane-theme-tool
+commit: 1bb809d82daa3824b7948fba066a6373e7657ce5
+date: 2026-04-16T22:16:33+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Fix lightness mismatch in palette grade and consolidate color utils
+- Use HSL lightness (max+min)/2 in pixel loop to match LUT builder
+  (was Rec.709 luma, causing saturated colors to grade too dark)
+- Extract rgbToHsl01, hslToRgb01, hue2rgb to color.ts as shared
+  primitives; remove duplicates from canvas-filters.ts
+- Extract hasPaletteGrade() predicate for the repeated condition
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
