@@ -1,0 +1,17 @@
+repository: serhii/jane-theme-tool
+commit: f84aedc74cc575e515ddc8901e1eeee191f62fce
+date: 2026-04-16T23:06:45+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Scale pixelate block size to match preview and export
+Same spatialScale fix applied to blur/oil-paint — block size now
+scales so the 1200px preview shows the same coarseness as the
+full-res export.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
