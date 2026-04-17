@@ -1,0 +1,19 @@
+repository: serhii/jane-theme-tool
+commit: 6f824c2a78d2ebc766bfd70b512f200abea1a27c
+date: 2026-04-17T12:22:04+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add interactive tone curves with histogram to image and color editors
+- Monotone cubic spline (Fritsch-Carlson) curves editor with
+  draggable control points and luminance histogram background
+- Applied in both the wallpaper image editor (pixel-level tone curve)
+  and the palette color editor (HSL lightness remapping)
+- Fix reset not clearing curve state in theme store and color editor
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
