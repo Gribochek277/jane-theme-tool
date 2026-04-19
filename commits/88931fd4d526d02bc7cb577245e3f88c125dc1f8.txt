@@ -1,0 +1,23 @@
+repository: serhii/jane-theme-tool
+commit: 88931fd4d526d02bc7cb577245e3f88c125dc1f8
+date: 2026-04-19T17:41:34+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add harmony swatches, recent colors, and palette variant nudges
+Color picker gains a row of 5 harmony swatches (analogous, triad,
+complement) that rotate the hue while holding saturation and lightness,
+plus a 12-slot recent-colors grid persisted in localStorage across
+sessions. Recents are debounced and skip writes when the color is
+already most-recent.
+
+Color Adjustments sidebar gains 6 nudge buttons (hue ±15°, saturation
+±15%, warmer/cooler) that bump the existing adjustment pipeline.
+Rapid clicks coalesce into a single undo entry.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
