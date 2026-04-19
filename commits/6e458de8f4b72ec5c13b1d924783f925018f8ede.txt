@@ -1,0 +1,25 @@
+repository: serhii/jane-theme-tool
+commit: 6e458de8f4b72ec5c13b1d924783f925018f8ede
+date: 2026-04-19T17:55:10+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add command palette (Ctrl+P) for discoverable actions
+Modal with search input, keyboard navigation (arrows / Home / End /
+Enter), and subsequence fuzzy match so 'rzm' finds 'reset zoom'. Ships
+with 18 commands across Navigate, Theme, Edit, Wallpaper, and View
+categories; wallpaper-specific commands are hidden when no wallpaper
+is loaded.
+
+Extracts zoom helpers to lib/utils/zoom.ts and the apply/undo/redo/
+extract/change-wallpaper handlers to lib/actions/themeActions.ts so
+the shortcut registrations and palette entries call the same
+implementations. Moves keymap and image-editor open/close flags into
+the ui store so commands can drive them.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
