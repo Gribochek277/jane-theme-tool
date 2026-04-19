@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 7d9a3f201ea9295762f37543922850037fbb2901
+date: 2026-04-19T10:38:11+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Move settings sidebar to left and inline color picker as right panel
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
