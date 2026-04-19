@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: abebaa211cbdb81735913667d99eff24d8281ee5
+date: 2026-04-19T11:25:49+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add blended palette extraction from main wallpaper and additional images
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
