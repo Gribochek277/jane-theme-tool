@@ -1,0 +1,26 @@
+repository: serhii/jane-theme-tool
+commit: d909cf42b7b8f51d78db6f1113da36bedcde4bd4
+date: 2026-04-19T17:17:14+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Overhaul image editor with undo, transforms, and canvas preview
+Adds rotate/flip, filter undo/redo, editable slider values with reset
+icons, auto-enhance (levels/contrast/white balance), custom preset
+save/load, master adjustment strength, arrow-key nudging in curves,
+and editor-scoped keyboard shortcuts.
+
+Fixes growing lag from the dataURL + img-decode render path by
+rendering filters straight into a bound canvas. Preview now reuses
+the destination canvas as the working buffer when no transform is
+needed, eliminating per-tick toDataURL encoding and bitmap-cache
+accumulation.
+
+Fixes eyedropper loupe clipping near viewport edges.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
