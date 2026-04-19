@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 151f2acd8a2894a5bed327caf6efd1b49fec1204
+date: 2026-04-19T11:30:38+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add descriptive tooltips to wallpaper hero action buttons
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
