@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: f02abe112ca25fd7d63407fc4383b06d52e1df46
+date: 2026-04-19T18:33:51+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Right-align header tabs
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
