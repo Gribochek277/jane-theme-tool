@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: b1050af99d2209e56c4d7e50fa628a7ae0a53044
+date: 2026-04-19T11:00:56+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add eyedropper with magnifier loupe for picking colors from wallpaper
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
