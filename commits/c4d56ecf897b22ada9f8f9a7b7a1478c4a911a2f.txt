@@ -1,0 +1,22 @@
+repository: serhii/jane-theme-tool
+commit: c4d56ecf897b22ada9f8f9a7b7a1478c4a911a2f
+date: 2026-04-19T17:30:12+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add WCAG contrast pills and HSL sliders to color picker
+Shows live contrast ratio + WCAG level (AAA/AA/AA-L/fail) against the
+terminal background and foreground anchors, color-coded per level.
+Suppresses the 'vs self' pill when editing the anchor itself. HSL
+sliders complement the existing RGB block with hue/saturation/lightness
+tracks using the same gradient + cursor pattern.
+
+Adds relativeLuminance, contrastRatio, and contrastLevel helpers to
+color.ts.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
