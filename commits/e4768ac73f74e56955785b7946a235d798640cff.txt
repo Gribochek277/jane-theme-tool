@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: e4768ac73f74e56955785b7946a235d798640cff
+date: 2026-04-19T13:16:57+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Drop redundant string cast on style.zoom read
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
