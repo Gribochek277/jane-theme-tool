@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 83beb3d12a73732e0772b96e290437f32d77353d
+date: 2026-04-19T11:05:02+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Move sidebar toggle to left of header and mirror divider icon
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
