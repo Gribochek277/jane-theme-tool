@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 3b3a826e3f465051e71eb0a5a971d8d9fe6f39a0
+date: 2026-04-19T15:31:53+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Extract openURL helper and trim about strip to version only
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
