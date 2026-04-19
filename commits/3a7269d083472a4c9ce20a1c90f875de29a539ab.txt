@@ -1,0 +1,19 @@
+repository: serhii/jane-theme-tool
+commit: 3a7269d083472a4c9ce20a1c90f875de29a539ab
+date: 2026-04-19T13:14:57+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Fix eyedropper loupe region when UI zoom is not 1
+On webkit2gtk, CSS zoom on <html> scales getBoundingClientRect() but
+leaves event.clientX/Y in logical coords, so the loupe sampled a patch
+offset from the cursor whenever Ctrl+=/Ctrl+- had been used. Normalize
+the rect into the same space as the mouse coords before computing the
+object-fit letterbox mapping.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
