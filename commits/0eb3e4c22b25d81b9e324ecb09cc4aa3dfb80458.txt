@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 0eb3e4c22b25d81b9e324ecb09cc4aa3dfb80458
+date: 2026-04-22T20:53:37+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add aether-cli skill for CLI usage guidance
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
