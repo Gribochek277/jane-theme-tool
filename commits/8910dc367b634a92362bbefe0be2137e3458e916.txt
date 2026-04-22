@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 8910dc367b634a92362bbefe0be2137e3458e916
+date: 2026-04-22T17:34:22+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Replace wallhaven pagination with infinite scroll and card-size toggle
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
