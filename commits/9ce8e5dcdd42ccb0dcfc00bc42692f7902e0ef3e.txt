@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 9ce8e5dcdd42ccb0dcfc00bc42692f7902e0ef3e
+date: 2026-04-23T09:57:51+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Drop dead exports and unreachable OKLCHHueDistance
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
