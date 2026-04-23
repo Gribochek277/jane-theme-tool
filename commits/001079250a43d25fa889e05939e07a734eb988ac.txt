@@ -1,0 +1,17 @@
+repository: serhii/jane-theme-tool
+commit: 001079250a43d25fa889e05939e07a734eb988ac
+date: 2026-04-23T21:15:49+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Explain GTK toggle side-effect in sidebar
+Add a short caveat under the GTK toggle so users know enabling it
+writes to ~/.config/gtk-{3,4}.0/gtk.css and isn't reverted by
+switching themes outside Aether — they have to click Clear.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
