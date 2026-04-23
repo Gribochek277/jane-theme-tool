@@ -1,0 +1,18 @@
+repository: serhii/jane-theme-tool
+commit: f87b00ea558e8419986714d15c412f30ef0c4894
+date: 2026-04-23T20:36:23+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Read theme colors from colors.toml instead of aether.override.css
+Prefer the active omarchy theme's colors.toml so Aether's UI reflects
+the live system theme, falling back to Aether's own generated output.
+Adds GetThemeColors() so the frontend can pull on mount and avoid a
+race with the watcher's startup emit.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
