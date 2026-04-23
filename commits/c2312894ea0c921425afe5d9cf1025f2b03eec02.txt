@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: c2312894ea0c921425afe5d9cf1025f2b03eec02
+date: 2026-04-23T09:45:52+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Allow editing RGB/HSL/OKLCH values by clicking them
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
