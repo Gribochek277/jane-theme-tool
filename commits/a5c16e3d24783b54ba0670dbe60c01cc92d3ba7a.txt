@@ -1,0 +1,19 @@
+repository: serhii/jane-theme-tool
+commit: a5c16e3d24783b54ba0670dbe60c01cc92d3ba7a
+date: 2026-04-23T20:41:55+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Seed defaults from tokyo-night on omarchy installs
+New ThemeState pulls palette and 0- wallpaper from the installed
+tokyo-night theme when available, falling back to the existing
+Catppuccin palette in standalone mode. Frontend calls GetInitialState
+on mount so stores start with the seeded values instead of their
+hardcoded defaults.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
