@@ -1,0 +1,21 @@
+repository: serhii/jane-theme-tool
+commit: c3377bebb424bf768b6c5e8fb3815d6ccba4a9ae
+date: 2026-04-25T20:26:37+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Honor current state in extract IPC handler
+Previously aether extract <wallpaper> via IPC ignored the current Mode
+and LightMode set on the running app — req.Mode == "" defaulted to
+"normal" and req.LightMode == nil defaulted to false. ExtractColors
+then wrote those defaults back into state, silently undoing any prior
+aether set-mode <mood> or aether toggle-light-mode.
+
+Now when the request omits these, fall back to the current state.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
