@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 6bc87533515c07205e89ac625dfb0eaaaf202715
+date: 2026-04-25T20:20:45+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Show Auto Detect as standalone item above mode groups
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
