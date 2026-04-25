@@ -1,0 +1,35 @@
+repository: serhii/jane-theme-tool
+commit: 6e63fcb843b0684393c6996b7a103494d5c0cbb3
+date: 2026-04-25T19:54:03+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Fix auto-extract pipeline defects
+- Drop NormalizeBrightness outlier loop that flattened ANSI lightness
+  toward an average and killed the natural yellow-bright/blue-dim hierarchy
+- Thread lightMode into CalculateColorScore so light-mode picks bias
+  toward darker candidates (L≈0.45) that actually contrast against white bg
+- Synthesize a sane bg when image lacks dark/light extremes — preserves
+  hue but pulls L into the proper bg range so backgrounds aren't muddy
+- Add circular-variance hue check to IsMonochromeImage so solid-color
+  wallpapers (e.g. all-blue) route to the dedicated mono generator
+- Lower monochrome image threshold 0.7 → 0.6 for better classification
+  on borderline-achromatic inputs
+- Stagger synthesized ANSI slots so they don't all collapse to the same
+  lightness when several slots fall back to synthesis
+- Boost chroma instead of L for already-bright bases in GenerateBrightVersion
+  so bright yellow is visibly distinct from yellow
+- Return -1 from FindForegroundColor synthesized fallback so the caller
+  doesn't lock a real pool color out of ANSI assignment
+
+Cleanup: drop unused AdjustColorLightness, OutlierLightnessThreshold,
+BrightThemeThreshold, VeryDarkBgLightness, VeryLightBgLightness.
+
+Cache version bumped to 6.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
