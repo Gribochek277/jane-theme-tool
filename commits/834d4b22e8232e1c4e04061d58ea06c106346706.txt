@@ -1,0 +1,28 @@
+repository: serhii/jane-theme-tool
+commit: 834d4b22e8232e1c4e04061d58ea06c106346706
+date: 2026-04-25T20:20:26+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Fix mono path bg + tune bg synthesis thresholds
+Validated with real-wallpaper extraction across ~/Wallpapers (sunset,
+forest, kanagawa, nord, everforest, ship-at-sea, moon, etc.):
+
+- Apply bg synthesis to monochrome path (synthesizeMonoBgIfMuddy) with
+  a relaxed L>0.35 threshold so themed wallpapers (Nord at L≈0.32,
+  Tokyo Night, Catppuccin) keep their iconic backgrounds, but genuinely
+  muddy mono-mode bg's still get cleaned up
+- Loosen chroma caps in chromatic bg synthesis (0.030→0.05 dark,
+  0.025→0.04 light) so saturated dark backgrounds keep visible tint
+- Use absolute target lightness (0.97/0.05) in FindForegroundColor's
+  synthesized fallback instead of bgL ± 0.65, guaranteeing 7:1+ contrast
+  without conditional math
+
+Cache version bumped to 7.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
