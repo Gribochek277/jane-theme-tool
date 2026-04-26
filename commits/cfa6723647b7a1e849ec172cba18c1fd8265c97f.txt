@@ -1,0 +1,22 @@
+repository: serhii/jane-theme-tool
+commit: cfa6723647b7a1e849ec172cba18c1fd8265c97f
+date: 2026-04-26T20:22:50+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Tighten frontend types and Go error handling, DRY palette helpers
+- Replace any with generated Wails types across 8 components and the wallhaven store; add hand-rolled Blueprint type
+- Fix invisible-in-light-mode controls in ImagePreview by using fixed white scrim text
+- Stop swallowing json marshal/unmarshal errors in app.go IPC handlers; tighten f.Close in theme applier
+- Shut down media server gracefully on exit; derive batch context from appCtx so shutdown cancels in-flight batches
+- Extract buildColorRoles (app.go) and resolvePalette (cli/inspect.go) — eliminates 3-way and 2-way duplication
+- Log previously-silent EnsureDir and cache-write failures
+- Tighter debounce generics; copyColor surfaces clipboard failures via toast
+- Send CLI wallpaper-download warning to stderr via fmt.Fprintf for consistency
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
