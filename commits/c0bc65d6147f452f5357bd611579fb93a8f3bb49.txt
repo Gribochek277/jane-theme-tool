@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: c0bc65d6147f452f5357bd611579fb93a8f3bb49
+date: 2026-04-26T08:20:55+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Make Targets strip hideable and move override count to bottom
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
