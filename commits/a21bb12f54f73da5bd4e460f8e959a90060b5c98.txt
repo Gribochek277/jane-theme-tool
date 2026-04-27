@@ -1,0 +1,19 @@
+repository: serhii/jane-theme-tool
+commit: a21bb12f54f73da5bd4e460f8e959a90060b5c98
+date: 2026-04-27T21:23:34+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Simplify overlay-token applier: lookup table + isLightRgb helper
+Collapse the 5 sequential setProperty calls into a [token, lightAlpha,
+darkAlpha] table so the App.svelte and index.html applier paths cannot
+silently drift on alpha tweaks. Extract isLightRgb() in color.ts so
+App.svelte stops duplicating the BT.601 luma formula. Name the
+bg-secondary RGB step as BG_SECONDARY_SHIFT.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
