@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 2cecb029f6bc7286873debcd9d39c3ed1d2a4867
+date: 2026-04-27T18:48:51+02:00
+author: bjarneo <bjarneo@users.noreply.github.com>
+branches: main
+
+message:
+Update to Oldjobojobo maintained hooks
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
