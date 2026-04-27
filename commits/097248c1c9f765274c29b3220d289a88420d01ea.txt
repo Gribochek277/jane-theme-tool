@@ -1,0 +1,19 @@
+repository: serhii/jane-theme-tool
+commit: 097248c1c9f765274c29b3220d289a88420d01ea
+date: 2026-04-27T21:31:55+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Pick curve editor ink from rendered bg, not just light-mode toggle
+A system Omarchy light theme paints --color-bg-primary light while the
+user's Aether light-mode toggle is still off — the white ink was then
+invisible against the light canvas. Read the resolved bg var with
+isLightColor() so ink polarity tracks the actual surface, falling back
+to the toggle when the var is unreadable.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
