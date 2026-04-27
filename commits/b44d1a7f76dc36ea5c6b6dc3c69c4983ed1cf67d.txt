@@ -1,0 +1,20 @@
+repository: serhii/jane-theme-tool
+commit: b44d1a7f76dc36ea5c6b6dc3c69c4983ed1cf67d
+date: 2026-04-27T20:50:03+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Fix light theme readability by deriving secondary/dimmed from foreground
+When the system theme has a light background, the default dark-mode
+fg-secondary/fg-dimmed rgba values rendered near-white on near-white,
+making labels invisible. Derive them from the theme foreground so they
+track the bg/fg pair regardless of light-mode toggle.
+
+Fixes #95
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
