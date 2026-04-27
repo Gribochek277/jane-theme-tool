@@ -1,0 +1,21 @@
+repository: serhii/jane-theme-tool
+commit: 78cd1867d987a9cdaf3b31cd970d9cd8fc93aa65
+date: 2026-04-27T21:18:07+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Adapt overlay tokens to theme bg luminance for light Omarchy themes
+bg-secondary, bg-surface, bg-elevated, bg-hover, border, and
+border-focus all used rgba(255,255,255,...) overlays tuned for dark
+backgrounds. On a light Omarchy theme they vanished, leaving the UI
+flat and panels indistinguishable from the main bg. Detect bg
+luminance and switch overlays to rgba(0,0,0,...) when light. Derive
+bg-secondary as a small contrasting shift of bg-primary so panels
+stay visually layered.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
