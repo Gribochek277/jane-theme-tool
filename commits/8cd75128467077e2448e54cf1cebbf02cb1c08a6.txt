@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 8cd75128467077e2448e54cf1cebbf02cb1c08a6
+date: 2026-04-29T21:28:00+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Disable file drag-and-drop into the window
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
