@@ -1,0 +1,18 @@
+repository: serhii/jane-theme-tool
+commit: 533c2f8ee108d5bb5d65b3fcf42da9e91346ab20
+date: 2026-05-01T21:31:01+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Recurse into ~/Wallpapers subfolders and add search to local tab
+Scan ~/Wallpapers recursively, auto-create it on first run, and skip hidden
+subdirectories. Files in subfolders carry their relative path as Name so the
+grid disambiguates duplicates. Add a Browse… picker, a substring search input,
+and a clear button in the local tab toolbar.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
