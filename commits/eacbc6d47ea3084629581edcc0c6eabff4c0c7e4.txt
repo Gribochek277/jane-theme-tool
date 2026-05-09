@@ -1,0 +1,22 @@
+repository: serhii/jane-theme-tool
+commit: eacbc6d47ea3084629581edcc0c6eabff4c0c7e4
+date: 2026-05-09T19:42:05+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add right-click context menu to color swatches
+Right-clicking a palette swatch or extended color now opens a menu
+with Edit, Copy hex, Lock/Unlock, selection toggle, and Pick from
+wallpaper. The same actions are still reachable via Click /
+Ctrl+Click / Shift+Click; the menu just gathers them in one place
+for users who don't know the modifier shortcuts.
+
+Adds a shared ContextMenu component with viewport-edge avoidance
+and Escape/click-outside dismissal.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
