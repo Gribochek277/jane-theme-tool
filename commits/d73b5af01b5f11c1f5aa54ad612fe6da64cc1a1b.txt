@@ -1,0 +1,27 @@
+repository: serhii/jane-theme-tool
+commit: d73b5af01b5f11c1f5aa54ad612fe6da64cc1a1b
+date: 2026-05-09T21:33:41+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Declutter WallpaperEditor toolbar and FilterControls
+WallpaperEditor toolbar:
+- 'Modified' label collapses to a small accent dot next to the title
+- Reset button shrinks (px-2 py-1) and disables when there are no
+  changes, instead of always being clickable
+- Cancel becomes a small icon button on the far right (matches the
+  close-X pattern from the color picker header)
+- Apply button gains an inline 'Ctrl+enter' kbd chip mirroring the
+  global Apply Theme button
+
+FilterControls: add five category headers (Tone, Color, Detail,
+Geometry, Snapshots) above the existing seven ExpandableSections so
+the 1300+ line panel reads as a hierarchy, mirroring the same
+treatment we did for SettingsSidebar.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
