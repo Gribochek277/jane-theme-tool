@@ -1,0 +1,30 @@
+repository: serhii/jane-theme-tool
+commit: 7d5c20395d75aaac6bcc18d464670dae94e82ea8
+date: 2026-05-09T20:31:47+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Declutter WallhavenFilters
+- Drop the inline 'Cat:', 'Purity:', 'Size:' prefix labels; chip
+  groups speak for themselves with a thin vertical separator between
+  groups (matching the bottom-bar pattern)
+- Replace the 2-option Order dropdown with a single arrow toggle
+  button (down/up) — saves width, clearer affordance
+- Add visible borders to the Sort and Resolution selects so they
+  match the rest of the app's input chrome
+- Push 'More' toggle and result count to a single right-aligned
+  cluster to balance the row
+- Tighten advanced row to a single flex line (color presets + API
+  key inline rather than two stacked sections)
+
+Also fixes an AppColorOverrides build break: the style:grid-template
+attribute had been wrapped across two lines by the formatter, which
+Svelte rejected. Use the [grid-template-columns:...] arbitrary-class
+syntax instead so it stays on one logical line.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
