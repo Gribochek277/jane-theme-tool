@@ -1,0 +1,33 @@
+repository: serhii/jane-theme-tool
+commit: 5ce29d692bd4439e42540a5a7561adfa19e4602f
+date: 2026-05-09T22:15:59+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Fix #99 — Sanitize Omarchy theme names
+The export name was passed to filepath.Join unmodified, so a name
+like 'Cust - Mytheme' produced an Omarchy theme directory whose
+basename contained spaces and punctuation. The Omarchy menu would
+list the theme but failed to select it because its switch script
+splits on whitespace.
+
+Add SlugifyThemeName to internal/omarchy: lowercase, strip anything
+that isn't a-z/0-9/-/_, collapse repeated hyphens, trim leading and
+trailing separators. Reject empty slugs (e.g. '!!!') with a clear
+error so the export doesn't silently succeed with a useless name.
+
+Also surface the resulting slug back in the success toast so users
+see exactly what name landed in Omarchy's menu (parsed from the
+returned export directory).
+
+Test: 12 cases covering spaces, punctuation, slashes, dots, leading
+and trailing separators, and empty/punctuation-only inputs.
+
+Reported-by: thejoshuam
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
