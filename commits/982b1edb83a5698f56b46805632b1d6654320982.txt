@@ -1,0 +1,17 @@
+repository: serhii/jane-theme-tool
+commit: 982b1edb83a5698f56b46805632b1d6654320982
+date: 2026-05-09T21:23:38+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Fade tab content on switch
+Wrap the tab branches in {#key activeTab} so a 100ms fade plays when
+the active tab changes. Reads prefers-reduced-motion at module load to
+disable the fade entirely for users who request it.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
