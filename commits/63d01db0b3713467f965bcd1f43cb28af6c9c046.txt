@@ -1,0 +1,22 @@
+repository: serhii/jane-theme-tool
+commit: 63d01db0b3713467f965bcd1f43cb28af6c9c046
+date: 2026-05-09T20:26:56+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add category headers to SettingsSidebar
+Group the nine sidebar sections under three thin non-interactive
+category labels (Generate, Adjust, Targets) so users get a hierarchy
+at a glance without an extra click target. Each subsection keeps its
+existing ExpandableSection behaviour. Light Mode stays at the top as
+the default-visible quick toggle. Order within categories favours
+generation tools first (Extraction Mode, Presets, Palette from Color,
+Gradient), then adjustments (Color Adjustments, Accessibility), then
+target apps (Neovim Themes, Template Toggles).
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
