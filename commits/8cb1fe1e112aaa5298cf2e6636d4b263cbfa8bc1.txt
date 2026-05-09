@@ -1,0 +1,21 @@
+repository: serhii/jane-theme-tool
+commit: 8cb1fe1e112aaa5298cf2e6636d4b263cbfa8bc1
+date: 2026-05-09T21:20:43+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Queue toasts and add click-to-dismiss
+Replace the showToast clobbering pattern with a small queue: rapid
+fires play one after the other instead of the second wiping the first.
+Same-message retriggers reset the timer rather than queueing duplicates.
+
+Visible toast now has a dismiss button (×) and shows '+N' when more are
+queued behind it. Action buttons (e.g. Undo) dismiss the current toast
+when clicked instead of letting it linger.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
