@@ -1,0 +1,26 @@
+repository: serhii/jane-theme-tool
+commit: 814c7f1204d2fbc426f15f5ef3326c9307b978b7
+date: 2026-05-09T21:30:21+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Clear all 16 a11y warnings
+Replace 'autofocus' attributes with programmatic focus via
+(BlueprintWidget search, AdjustmentSlider edit input, TagPicker name
+input). Add aria-label to icon-only buttons (TagPicker create + color
+picks, KeymapDialog close). Add onkeydown Enter/Space handlers to
+role=button spans (ColorSwatch + ExtendedColors lock icons,
+AdjustmentSlider value display). Modal backdrops (SaveDialog,
+ActionBar Import + Export, TagPicker outside-click) get role=
+'presentation' plus a single svelte-ignore for click-events-have-
+key-events because Escape dismissal is handled at the dialog level.
+
+svelte-check now reports 0 errors, 0 warnings (was 0 errors, 16
+warnings).
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
