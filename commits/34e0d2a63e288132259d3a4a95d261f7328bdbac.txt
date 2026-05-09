@@ -1,0 +1,36 @@
+repository: serhii/jane-theme-tool
+commit: 34e0d2a63e288132259d3a4a95d261f7328bdbac
+date: 2026-05-09T21:56:39+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Final round of UX polish
+- AETHER header button now navigates to the Editor tab instead of
+  opening GitHub. GitHub already has a home in the About tab, and a
+  header logo conventionally goes home, not to a github page
+- Drop the redundant LightModeToggle from SettingsSidebar; the same
+  toggle now lives as an icon button in the HeaderBar (also delete
+  the now-unused component file)
+- Extract SearchIcon shared component (3 sites: HeaderBar magnifier,
+  WallhavenBrowser empty-state icon, LocalBrowser empty-state icon)
+  with a configurable strokeWidth prop
+- Extract KbdInverse shared component for the inline accent-button
+  kbd chip; replaces the duplicated class string in both the
+  ActionBar Apply Theme button and the WallpaperEditor Apply button
+- AppColorOverrides now uses the existing ExpandableSection shared
+  component for its expand/collapse instead of a custom chevron
+  pattern; matches the rest of the sidebar's expand UX
+- Add a prefers-reduced-motion guard for the chrome-surface color
+  transitions in app.css
+- New Modal shared component handles the backdrop, outside-click
+  close, and Escape dismissal in one place; ConfirmDialog,
+  SaveDialog, and ActionBar's Export dialog all migrated to it.
+  Removes ~35 lines of duplicated backdrop boilerplate and the
+  six matching svelte-ignore comments.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
