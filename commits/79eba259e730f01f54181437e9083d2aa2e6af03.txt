@@ -1,0 +1,19 @@
+repository: serhii/jane-theme-tool
+commit: 79eba259e730f01f54181437e9083d2aa2e6af03
+date: 2026-05-09T20:14:02+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Confirm before Revert and Reset
+Both Revert and Reset wipe state with no undo path, so a one-misclick
+hazard. Adds a small ConfirmDialog component (Esc to cancel, Enter to
+confirm, autofocused Confirm button) and gates both actions behind it.
+
+ConfirmDialog is generic and works for any future destructive prompt.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
