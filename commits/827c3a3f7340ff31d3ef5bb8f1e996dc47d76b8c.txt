@@ -1,0 +1,24 @@
+repository: serhii/jane-theme-tool
+commit: 827c3a3f7340ff31d3ef5bb8f1e996dc47d76b8c
+date: 2026-05-09T21:25:28+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Polish form validation feedback
+SaveDialog: focus the name input on open; if user tries to save with
+empty name, show 'Theme name is required' inline error and re-focus
+the field instead of silently disabling the button.
+
+Color picker hex input: add 'Enter a 6-digit hex like #1a2b3c'
+helper text below the field when the value is invalid, replacing the
+contrast pills until the input is valid again. aria-invalid +
+aria-describedby for screen readers.
+
+Export dialog: focus the theme-name input on open.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
