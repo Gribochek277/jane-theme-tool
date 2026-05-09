@@ -1,0 +1,22 @@
+repository: serhii/jane-theme-tool
+commit: 51acf01909b70cb9b1ad3d4c2f763c2473f2d452
+date: 2026-05-09T20:18:02+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add keyboard navigation to ColorPaletteGrid
+Roving tabindex on the 16 palette swatches: arrow keys move focus
+across the 8 cols x 2 rows grid (Right wraps to next row, Down/Up
+toggle between normal and bright row). Enter opens the picker,
+L toggles lock, C copies the hex. Visible focus ring via
+focus-visible:ring-2 ring-accent.
+
+Pure addition; existing click and modifier-click handlers are
+unchanged.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
