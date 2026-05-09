@@ -1,0 +1,31 @@
+repository: serhii/jane-theme-tool
+commit: 79250462c98765967a3dafef6507274f8f03e3b9
+date: 2026-05-09T21:45:29+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Tighten review findings across recent UI work
+- Extract SectionLabel shared component (eight previously-inlined h4
+  category headers across SettingsSidebar and FilterControls)
+- Extract CloseIcon shared component (six previously-inlined X paths
+  across Toast, KeymapDialog, WallpaperEditor, ColorPickerDialog,
+  TagPicker)
+- Add prefersReducedMotion() helper to utils/browser.ts; App.svelte
+  uses it in place of an inline matchMedia/try-catch block
+- Add onActivate(handler) helper to utils/keyboard.ts for the Enter/
+  Space-as-click pattern; ColorSwatch, ExtendedColors, and
+  AdjustmentSlider lock icons + value display use it instead of
+  inline keydown handlers (drops two 'as unknown as MouseEvent' casts)
+- Consolidate the two ConfirmDialog instances in ActionBar into one,
+  driven by a CONFIRM_CONFIG lookup keyed on confirmKind
+- Strip narrating-WHAT comments above the new registerShortcut calls
+  in App.svelte (the literal string already says it)
+- Replace the awkward <div class="mb-3"></div> spacer in SaveDialog
+  with mt-3 on the following button row
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
