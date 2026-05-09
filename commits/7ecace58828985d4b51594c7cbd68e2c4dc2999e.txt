@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 7ecace58828985d4b51594c7cbd68e2c4dc2999e
+date: 2026-05-09T07:23:24-04:00
+author: Doug Burks <doug.burks@securityonionsolutions.com>
+branches: main
+
+message:
+allow themes to apply even if they are missing both colors.toml and kitty.conf (#104)
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
