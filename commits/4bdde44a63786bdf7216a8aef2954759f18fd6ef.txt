@@ -1,0 +1,27 @@
+repository: serhii/jane-theme-tool
+commit: 4bdde44a63786bdf7216a8aef2954759f18fd6ef
+date: 2026-05-09T22:03:48+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Tighten Modal API and align dialog patterns
+Add an optional onenter prop to Modal so the consolidated keyboard
+contract (Escape-closes, Enter-confirms) lives in one place.
+ConfirmDialog drops its own Enter window listener and forwards
+onenter to Modal. SaveDialog does the same and trades its open=
+true literal for an open prop forwarded by the parent, so its API
+matches ConfirmDialog and the Export modal.
+
+ConfirmDialog Cancel restyles to the borderless 'text-fg-dimmed
+hover:text-fg-secondary' pattern used by SaveDialog, Export, and
+the rest of the app's secondary buttons.
+
+LockIcon gains a strokeWidth prop matching SearchIcon's shape so
+the two share the same configuration surface.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
