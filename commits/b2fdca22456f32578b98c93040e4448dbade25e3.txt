@@ -1,0 +1,24 @@
+repository: serhii/jane-theme-tool
+commit: b2fdca22456f32578b98c93040e4448dbade25e3
+date: 2026-05-09T18:56:40+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Redesign color picker sidebar
+- Consolidate header buttons (eyedropper/lock/reset/close) into one icon row
+- Inline contrast as a single line under hex input
+- Add copy-hex button using shared copyColor()
+- Replace the 4-row ShadeGrid with a 2D saturation x lightness tone grid
+  plus a 12-step hue rainbow strip
+- Swap local ratio() for the existing contrastRatio() utility
+- Make hexInput validation a $derived; consolidate ANSI-edit guards into
+  a single isAnsi flag
+- Hoist the dynamic Wails import and add a stale-resolve token guard for
+  ComputeVariables
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
