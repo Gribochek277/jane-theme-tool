@@ -1,0 +1,17 @@
+repository: serhii/jane-theme-tool
+commit: ecd6358152cd6657c34e85a088712f25e6e2ce64
+date: 2026-05-09T19:52:35+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Move Targets, GitHub, X to the left footer gutter
+Group all metadata + persistent links on the left so the right edge
+stays reserved for the primary action button (Apply Theme on the
+editor tab, Go to Editor on browse tabs).
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
