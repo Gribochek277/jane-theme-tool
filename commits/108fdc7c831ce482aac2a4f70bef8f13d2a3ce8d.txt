@@ -1,0 +1,22 @@
+repository: serhii/jane-theme-tool
+commit: 108fdc7c831ce482aac2a4f70bef8f13d2a3ce8d
+date: 2026-05-09T19:14:15+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Improve and normalize browse tab empty states
+Add a shared EmptyState component (icon + title + body + optional CTAs)
+and use it across all five browse tabs. Each empty state now offers a
+clear next action: clear-search/filters when results are filtered out,
+or jump to a relevant tab when the data set is genuinely empty.
+
+Also normalize the BlueprintsView toolbar to match the px-3 py-2 shape
+the other browse toolbars use, and tighten loading copy from 'Loading…'
+banners to a shared text-[12px] centered placeholder.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
