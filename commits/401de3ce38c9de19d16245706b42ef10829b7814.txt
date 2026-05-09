@@ -1,0 +1,25 @@
+repository: serhii/jane-theme-tool
+commit: 401de3ce38c9de19d16245706b42ef10829b7814
+date: 2026-05-09T22:18:21+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Fix #93 — Configurable system theme search paths
+Make the System Themes tab pick up themes from non-omarchy locations.
+
+Add AETHER_EXTRA_THEME_DIRS env var (colon-separated like PATH);
+entries are prepended to the default search list, so a custom directory
+wins over the omarchy paths when the same theme name appears in both.
+
+Also add ~/.config/themes as a third default for users who keep themes
+in a generic location, matching the path the owner suggested in the
+issue thread.
+
+Documented in docs/cli.md alongside the existing XDG section.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
