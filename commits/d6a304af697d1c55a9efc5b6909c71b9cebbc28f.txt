@@ -1,0 +1,24 @@
+repository: serhii/jane-theme-tool
+commit: d6a304af697d1c55a9efc5b6909c71b9cebbc28f
+date: 2026-05-09T19:59:26+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Tighten review findings across recent UI work
+- Extract LoadingState component for the four (now five — Wallhaven
+  too) browse views; drop the inlined 'flex h-full ... text-[12px]'
+  placeholder
+- Regroup menu position state in ColorSwatch and ExtendedColors into
+  a single $state object so all four fields move together (matches
+  ContextMenu's own 'pos' pattern)
+- Switch ContextMenu items to a tagged union (kind: 'item' | 'divider')
+  so the template can narrow with item.kind without an Exclude cast
+- Add 'applying' derived to ActionBar; replaces four getIsApplying()
+  calls inside the Apply button template
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
