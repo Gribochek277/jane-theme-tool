@@ -1,0 +1,19 @@
+repository: serhii/jane-theme-tool
+commit: d20985a4e1b0f52e9c4c17df56a1127c30174ae0
+date: 2026-05-09T20:07:28+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add About tab and move external links there
+Adds an 'About' tab to the right end of the HeaderBar with a clean
+landing page: app description, version, GitHub + X / Twitter cards,
+author, and license. Removes the GitHub and X icon buttons from the
+ActionBar's left gutter so the bottom strip is back to function-only
+content (version, override count, Targets toggle).
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
