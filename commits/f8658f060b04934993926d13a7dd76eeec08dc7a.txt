@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: f8658f060b04934993926d13a7dd76eeec08dc7a
+date: 2026-05-09T13:33:10+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Default color picker to OKLCH
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
