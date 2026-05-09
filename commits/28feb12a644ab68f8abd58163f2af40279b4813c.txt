@@ -1,0 +1,22 @@
+repository: serhii/jane-theme-tool
+commit: 28feb12a644ab68f8abd58163f2af40279b4813c
+date: 2026-05-09T19:49:35+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Fold AboutStrip into ActionBar gutters
+Removes the bottom AboutStrip component and tucks its content into the
+ActionBar's left/right gutters: version + override count on the left,
+GitHub + X icon links + Targets toggle on the right. Saves a full row
+of bottom chrome (24px) while keeping every feature reachable.
+
+Each tab's existing left/right action groups continue to occupy the
+center, now wrapped in a flex-1 container so they grow into the
+available space between the gutters.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
