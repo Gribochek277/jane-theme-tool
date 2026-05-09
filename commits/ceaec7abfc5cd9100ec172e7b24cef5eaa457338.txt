@@ -1,0 +1,21 @@
+repository: serhii/jane-theme-tool
+commit: ceaec7abfc5cd9100ec172e7b24cef5eaa457338
+date: 2026-05-09T21:19:01+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Surface light mode + command palette + keymap in HeaderBar
+Add three icon buttons to the right of the tab nav:
+- sun/moon toggle for light mode (was buried in the sidebar)
+- magnifier opens the command palette (Ctrl+P)
+- ? opens the keyboard-shortcuts dialog (Ctrl+K)
+
+Turns three high-frequency / high-discoverability actions into one-click
+chrome-level affordances.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
