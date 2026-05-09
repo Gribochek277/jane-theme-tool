@@ -1,0 +1,16 @@
+repository: serhii/jane-theme-tool
+commit: e984869bd3143125e746eb2de0c4e878bc4ea77c
+date: 2026-05-09T21:12:40+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add Ctrl+B shortcut to toggle sidebar
+Single registerShortcut call. Update the keymap dialog and the
+sidebar-toggle button's tooltip so the shortcut is discoverable.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
