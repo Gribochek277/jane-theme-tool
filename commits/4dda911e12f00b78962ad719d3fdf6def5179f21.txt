@@ -1,0 +1,22 @@
+repository: serhii/jane-theme-tool
+commit: 4dda911e12f00b78962ad719d3fdf6def5179f21
+date: 2026-05-09T19:46:53+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Declutter wallpaper hero action bar
+Replace the row of five same-weight buttons with a tighter layout:
+small icon buttons for utility actions (View, Edit, Change), text
+buttons for the primary actions (Extract / Extract All), and a
+filename hint on the left so the user knows which file is loaded.
+
+Extract All now also shows the image count it will blend (e.g.
+'Extract All · 4'). Both Extract buttons disable while extraction
+is in flight.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
