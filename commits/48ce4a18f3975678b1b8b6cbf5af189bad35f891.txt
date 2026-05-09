@@ -1,0 +1,19 @@
+repository: serhii/jane-theme-tool
+commit: 48ce4a18f3975678b1b8b6cbf5af189bad35f891
+date: 2026-05-09T19:09:47+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add keyboard shortcut hints to primary actions
+- Inline 'Ctrl+enter' chip on the Apply Theme button so the shortcut is
+  visible at all times, not only via the keymap dialog
+- Add shortcut hints to Undo/Redo tooltips (Ctrl+Z, Ctrl+Shift+Z)
+- Extract shared Kbd component matching the existing inline style;
+  HeroEmptyState now uses it
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
