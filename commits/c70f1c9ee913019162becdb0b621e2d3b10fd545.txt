@@ -1,0 +1,26 @@
+repository: serhii/jane-theme-tool
+commit: c70f1c9ee913019162becdb0b621e2d3b10fd545
+date: 2026-05-09T20:29:26+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Declutter AppColorOverrides
+- Replace the dropdown app selector with a wrap-friendly chip row.
+  Apps with overrides get an outlined chip + count badge, so users
+  can see at a glance which apps they've customised without opening
+  the dropdown
+- Larger swatches (60px grid columns instead of 38px min) with
+  full role labels (replace_with_spaces) instead of cryptic
+  three-letter codes (B.Mag, Dr.BG, etc.). Only the longest 'bright_*'
+  and 'selection_*' roles still get a short alias
+- Right-click any swatch for Edit / Copy hex / Reset (when overridden)
+  via the shared ContextMenu component
+- Use appLabel() from constants/apps.ts so 'gtk' renders as 'GTK',
+  'vscode' as 'VS Code', etc., matching the Targets strip
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
