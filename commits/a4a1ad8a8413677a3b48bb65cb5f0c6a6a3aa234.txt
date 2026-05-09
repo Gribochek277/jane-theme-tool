@@ -1,0 +1,20 @@
+repository: serhii/jane-theme-tool
+commit: a4a1ad8a8413677a3b48bb65cb5f0c6a6a3aa234
+date: 2026-05-09T19:05:13+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Surface pending state on Live preview badge
+Track livePending in the UI store and set it when the debounced live
+apply is scheduled, clearing it once the apply lands. The badge shows
+'Syncing' with a ping while a change is in flight, and falls back to
+the steady 'Live' label when idle, so users can tell the difference
+between 'live is on, nothing pending' and 'live is on, change in
+flight'.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
