@@ -1,0 +1,27 @@
+repository: serhii/jane-theme-tool
+commit: a1345d816091ef3e669e7b0841593a86c0f6ea6d
+date: 2026-05-10T19:10:17+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add wallpaper-only action on browse cards
+Add a 'Wallpaper only' button to each browse card (Local, Favorites,
+Wallhaven) that swaps the wallpaper and applies it without re-extracting
+or otherwise touching the current palette. Closes the gap of having to
+edit the whole theme just to change the background.
+
+Shared applyWallpaperOnly helper in themeActions.ts handles the http
+download case for Wallhaven URLs, sets the path, runs the standard
+apply pipeline, and surfaces a 'Wallpaper applied' toast distinct from
+the regular Apply Theme one.
+
+The existing 'Use' button keeps its 'set path and open editor' meaning
+for users who do want to also tweak colors. Both buttons are disabled
+while an apply is in flight to prevent overlapping IPC calls.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
