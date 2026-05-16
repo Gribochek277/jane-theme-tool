@@ -1,0 +1,17 @@
+repository: serhii/jane-theme-tool
+commit: e3d1a774d34558ffedca271eb0bd3038c9aa1612
+date: 2026-05-16T11:52:09+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add --gtk / --no-zed / --no-vscode / --no-neovim toggles to aether --generate
+Mirrors the GUI's per-app theme integrations on the CLI side. GTK stays
+opt-in because it rewrites ~/.config/gtk-*/; the editor integrations are
+opt-out and on by default.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
