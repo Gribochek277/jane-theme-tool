@@ -1,0 +1,18 @@
+repository: serhii/jane-theme-tool
+commit: fb31afcd57f74473a189dfa8973411ee2b9939db
+date: 2026-05-16T11:52:28+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Polish Zed and VSCode theme surfaces with {lighter_bg} chrome
+Title bar, status bar, tab strip, panels, and elevated surfaces now use
+{lighter_bg} so they sit one step above the editor background instead of
+matching it. Adjusts element.hover / element.selected opacities to read
+better on both light and dark variants.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
