@@ -1,0 +1,19 @@
+repository: serhii/jane-theme-tool
+commit: 69eae2652bc63419717418a9073509b7d5f8a17f
+date: 2026-05-16T11:52:43+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Drop BackgroundEffect.blurRegion from Quickshell widgets
+Hyprland does not implement ext-background-effect-v1, so the QML call
+just logged a harmless protocol-probe warning without doing anything;
+the actual blur comes from the layerrule. Removing it cleans up the
+startup log and the docs now point users at adding it back manually
+for compositors that do support the protocol.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
