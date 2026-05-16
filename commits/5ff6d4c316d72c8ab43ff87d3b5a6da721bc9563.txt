@@ -1,0 +1,20 @@
+repository: serhii/jane-theme-tool
+commit: 5ff6d4c316d72c8ab43ff87d3b5a6da721bc9563
+date: 2026-05-16T11:52:21+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Fix btop theme: replace {selection} with {lighter_bg} so highlights render
+{selection} maps to the foreground role (white on dark themes) so
+selected_bg and meter_bg were collapsing into the main text colour and
+disappearing. Switching to {lighter_bg} gives a visible row highlight,
+and proc_misc moves to {cyan} for a distinct graph accent. Drop the
+gradient_color_* block - btop falls back to a sensible spectrum without
+them and the old fg/bg pairings were not landing well on the new palette.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
