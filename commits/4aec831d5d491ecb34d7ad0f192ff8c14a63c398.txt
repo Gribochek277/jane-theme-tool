@@ -1,0 +1,18 @@
+repository: serhii/jane-theme-tool
+commit: 4aec831d5d491ecb34d7ad0f192ff8c14a63c398
+date: 2026-05-16T11:52:02+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add --wallhaven-thumbs, --wallhaven-download, --wallhaven-info CLI commands
+Wraps the wallhaven client with three new subcommands so omarchy-menu-images
+and other shell-side callers can browse, fetch, and inspect wallpapers
+without spinning up the GUI. --wallhaven-thumbs fans out thumbnail downloads
+8-wide and caches them under ~/.cache/aether/wallhaven-thumbs.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
