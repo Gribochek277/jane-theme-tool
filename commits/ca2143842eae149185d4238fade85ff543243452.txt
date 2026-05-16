@@ -1,0 +1,17 @@
+repository: serhii/jane-theme-tool
+commit: ca2143842eae149185d4238fade85ff543243452
+date: 2026-05-16T11:52:35+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Drop neovim config override from template
+Hot-reload is wired up by aether.nvim's own setup, so the explicit
+config function in the LazyVim spec is redundant. Removing it lets
+users keep the default Lazy block.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
