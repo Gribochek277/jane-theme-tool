@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 05bd0133898cf3a62e62df156425ce593397c2e4
+date: 2026-05-21T08:36:07+02:00
+author: bjarneo <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add waybar-themes by HANCORE to complementary projects
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
