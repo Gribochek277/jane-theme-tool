@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: e06dcfe32b901bb4dabc2a484f5c9d00e359151b
+date: 2026-05-23T09:34:58+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add foot terminal template
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
