@@ -1,0 +1,18 @@
+repository: serhii/jane-theme-tool
+commit: ea92046bb46e789c3030f4bdbdc25c8be517175d
+date: 2026-05-25T23:09:35+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Route aether:// silent=true through the CLI apply path
+silent=true now applies directly inside the URL-handler process via
+writer.ApplyTheme, matching aether --import-colors-toml semantics. No
+GUI launch, no IPC, no staged pending file. Wallpaper-only silent links
+preserve the current palette by reading the applied colors.toml on disk.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
