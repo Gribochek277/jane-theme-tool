@@ -1,0 +1,20 @@
+repository: serhii/jane-theme-tool
+commit: 9267660511281ae496ee0c3728ff5ebd39f08a02
+date: 2026-05-25T23:04:47+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add mode= and silent= params plus URL support for CLI imports
+aether://apply now accepts mode=light|dark to force light/dark mode before
+applying, and silent=true to skip the confirm dialog for first-party flows.
+
+--import-colors-toml and --import-base16 now accept URLs in place of file
+paths, and --wallpaper accepts URLs too. Same web-imports cache, no
+dialog (CLI is already a trusted context).
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
