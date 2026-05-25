@@ -1,0 +1,20 @@
+repository: serhii/jane-theme-tool
+commit: ecb32254eee084351fccbc72649f1bf487aecb29
+date: 2026-05-25T22:48:02+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add aether:// web handler for one-click theme imports
+Register x-scheme-handler/aether so themes published on the web apply with
+a single click. Supports aether://apply?external_theme=URL, ?colors=URL,
+and ?wallpaper=URL (combinable). Downloads cached to ~/.cache/aether/
+web-imports/ (sha256-named, idempotent), then a confirm dialog in the GUI
+previews the palette + wallpaper before applying. Applies verbatim, no
+extraction; not saved as a blueprint.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
