@@ -1,0 +1,23 @@
+repository: serhii/jane-theme-tool
+commit: 9be756541add2066893dd0bc6cff9dfcd097b3ab
+date: 2026-05-26T09:02:21+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add as_omarchy_theme= to aether:// for one-click Omarchy theme installs
+aether://apply?colors=URL&wallpaper=URL&as_omarchy_theme=nord renders the
+imported palette + wallpaper into ~/.config/omarchy/themes/nord/ as a full
+theme bundle (colors.toml, backgrounds/, per-app templates) and runs
+omarchy-theme-set nord. Theme persists in the Omarchy picker.
+
+Name is validated against [A-Za-z0-9][A-Za-z0-9_.-]* so it's safe as both
+a filesystem path and an argv argument. Errors out if omarchy-theme-set
+isn't on PATH. Always silent — installing into the system themes dir is
+the publisher's consent action.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
