@@ -1,0 +1,26 @@
+repository: serhii/jane-theme-tool
+commit: b6d1d7f0df0e6e28b66988b4897e3376af065c37
+date: 2026-05-26T17:58:21+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Cap tint angular shift at 30 degrees to preserve ANSI hue identity
+A blue-tinted image (baseHue ~270) at strength 0.65 would rotate ANSI red
+(29) by ~77 degrees, landing in purple territory and producing a
+"really blue" palette where every ANSI slot collapsed into the cool
+side. Sepia was fine because base hue (~50) is only 21 degrees from
+ANSI red — the shortest path is short enough that 65% strength stays
+within identity. The bug only manifested when canonical and base hues
+were far apart.
+
+applyTintStrength now clamps the post-strength shift to +/- 30 degrees,
+so red stays red, green stays green, yellow stays yellow — just with a
+slight tint in the direction of the image hue. Sepia palettes are
+barely affected (shifts naturally small).
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
