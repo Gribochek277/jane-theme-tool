@@ -1,0 +1,19 @@
+repository: serhii/jane-theme-tool
+commit: 7e41f3ddd4df3dbe211b112dce678e2224139af9
+date: 2026-05-26T17:23:19+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Redesign LocalBrowser card hover overlay with clearer hierarchy
+Three peer buttons (Use / Wallpaper only / Preview) overflowed narrow
+180-220px cards and gave the eye no anchor. Now: centered "Use" as the
+prominent primary action (accent fill, fixed min-width), with secondary
+"Wallpaper only · Preview" as inline text links below. Scrim alpha bumped
+from 50 to 60 to match the rest of the wallpaper-overlay convention.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
