@@ -1,0 +1,28 @@
+repository: serhii/jane-theme-tool
+commit: f45706aa70236cfe337a3aef5937dd35f8d6e2c1
+date: 2026-05-26T16:59:25+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Honor real tint vs JPEG noise in monochrome palette generation
+Two-way split based on detectMonochromeTint:
+- Average chroma below MinMeaningfulTintChroma (0.008) -> pure grayscale.
+  Fixes B&W JPEGs and near-grayscale photos that previously produced a
+  blue palette from JPEG compression noise (3 of 16 samples with chroma
+  0.005 clustered around hue 240 were enough to trip the old detector).
+- Above the floor -> strong-tint generator. Removes the middle "subdued
+  rainbow at chroma 0.06" path that produced six visibly different hues
+  from images users perceived as monochrome (sepia paintings, faintly
+  blue-green pixel art, themed wallpapers).
+
+Strong-tint generator now uses synthesizeMonoBgIfMuddy for bg, so
+Nord/Tokyo Night/sepia keep their image-derived background instead of
+clamping to extreme lightness. Contrast guard catches pathological gray
+inputs where darkest is close to lightest.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
