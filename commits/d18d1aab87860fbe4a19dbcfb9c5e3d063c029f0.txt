@@ -1,0 +1,26 @@
+repository: serhii/jane-theme-tool
+commit: d18d1aab87860fbe4a19dbcfb9c5e3d063c029f0
+date: 2026-05-26T16:59:57+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Render neovim.lua / aether.zed.json / vscode.json on every apply path
+Every apply path except `aether --generate` passed a bare theme.Settings{}
+(zero value) to writer.ApplyTheme. Settings.IncludeNeovim, IncludeZed and
+IncludeVscode are all bool, so the zero value silently skipped all three
+optional templates. Users running --import-colors-toml, --import-base16,
+--apply-blueprint, aether://apply web links, the GUI confirm dialog, and
+the as_omarchy_theme install all got a half-applied theme with no
+neovim.lua / aether.zed.json / vscode.json — even though --generate
+produced them.
+
+Added theme.DefaultApplySettings() returning the same defaults as
+--generate (zed/vscode/neovim on, gtk off) and routed all 6 bare-Settings
+call sites through it. ExportTheme keeps its explicit per-app toggles.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
