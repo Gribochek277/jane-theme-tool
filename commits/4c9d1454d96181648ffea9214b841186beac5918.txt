@@ -1,0 +1,34 @@
+repository: serhii/jane-theme-tool
+commit: 4c9d1454d96181648ffea9214b841186beac5918
+date: 2026-05-26T17:32:12+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Polish light mode: accent-fg token, card overlay alphas, Favorites/Wallhaven hover
+Three related light-mode fixes.
+
+1. Accent button text was hardcoded to #111116 in 14 places. That works
+   in dark mode (light blue accent + dark text reads) but in light mode
+   the accent flips to a darker blue and dark text becomes unreadable.
+   Replaced with a new --color-accent-fg theme token: #111116 by default,
+   #ffffff in light mode. App.svelte and the index.html first-paint
+   script also recompute it from the user's runtime accent luminance
+   so custom themes get contrast-correct button text automatically.
+
+2. bg-surface / bg-elevated / bg-hover / border alphas were too low in
+   light mode (0.03 black over 0.96 white = invisible card edges). Bumped
+   to roughly 2x of the dark-mode values, sourced from the same three
+   places that need to stay in sync (app.css defaults, App.svelte runtime,
+   index.html first-paint).
+
+3. FavoritesView and Wallhaven WallpaperCard hover overlays now match
+   the LocalBrowser pattern: centered primary "Use" with secondary
+   actions as inline text links below, instead of three or four peer
+   buttons crammed across a narrow card.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
