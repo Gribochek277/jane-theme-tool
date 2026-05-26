@@ -1,0 +1,24 @@
+repository: serhii/jane-theme-tool
+commit: d9c2a2294df02574740fe402db42bfb30eb95f61
+date: 2026-05-26T17:23:48+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Fix two light-mode rendering bugs flagged by full audit
+Toast.svelte: hardcoded bg-[#222228] kept the toast dark in light mode
+while text-fg-primary flipped to dark text, producing invisible labels.
+Replaced with bg-bg-elevated so background and text invert together.
+
+WallpaperEditor.svelte: "Loading image..." used text-fg-dimmed over a
+fixed bg-black/40 scrim; the text flipped to dark in light mode while
+the scrim stayed dark. Switched to text-white/80 per the CLAUDE.md rule
+("never theme tokens on a black scrim").
+
+Audit of ~50 components found no other real light-mode regressions.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
