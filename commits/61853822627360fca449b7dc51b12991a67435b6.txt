@@ -1,0 +1,23 @@
+repository: serhii/jane-theme-tool
+commit: 61853822627360fca449b7dc51b12991a67435b6
+date: 2026-05-26T09:38:20+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Honor mode = light|dark declared inside colors.toml
+ParseColorsToml now reads `mode = "light"|"dark"` (or `light_mode = true|
+false`) from the file itself and returns it as a fourth value. Publishers
+can ship a self-describing light theme without having to pass mode=light
+in the aether:// URL.
+
+Precedence is URL mode= -> colors.toml mode -> current setting. Applied
+in runSilentApply, runOmarchyInstall, and ConfirmExternalImport via a
+shared resolveLightMode helper; the GUI path re-parses the colors.toml
+so both light->dark and dark->light transitions work from the file alone.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
