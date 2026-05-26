@@ -1,0 +1,24 @@
+repository: serhii/jane-theme-tool
+commit: 5417ff8cfec8c2779dc5d885a049faa8bc45b0f2
+date: 2026-05-26T16:59:42+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add viewport windowing to LocalBrowser for 10k+ wallpapers
+LocalBrowser previously mounted every card via {#each filtered} regardless
+of viewport size. With 10k+ wallpapers in ~/Wallpapers this froze the
+renderer at startup: 10k cards x (LazyImage + TagPicker + several SVG
+buttons) = 30k+ Svelte component instances, 150k+ DOM nodes.
+
+Replaced with a windowed slice keyed off scroll position. ResizeObserver
+tracks container size, derived columns/rowHeight compute the visible
+range, top/bottom spacer divs preserve the full scrollable height so the
+native scrollbar still feels right. At any scroll position only ~50-70
+cards stay mounted regardless of total list size.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
