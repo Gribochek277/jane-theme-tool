@@ -1,0 +1,22 @@
+repository: serhii/jane-theme-tool
+commit: 2d151b0b1f6cf1f83f8eb37a2ff1772e6015175d
+date: 2026-05-28T18:46:58+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Scale tinted-monochrome chroma toward source image's saturation
+Near-grayscale wallpapers (e.g. blue-gray aerial photos with mean dominant
+chroma ~0.02) were producing a full vivid rainbow because the tinted-mono
+generator stamped ANSI 1-6 at fixed chroma 0.09-0.14. Now those arrays are
+scaled by a factor derived from the source image's mean chroma, clamped to
+[0.4, 1.0]. Strongly-tinted sources (Nord, sepia, blueprint) reach 1.0 and
+are unchanged; grayer sources mute down toward the floor, which still keeps
+the six hues distinguishable so red=error / green=success terminal semantics
+survive.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
