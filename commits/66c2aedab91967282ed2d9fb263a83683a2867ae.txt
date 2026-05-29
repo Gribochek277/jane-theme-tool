@@ -1,0 +1,25 @@
+repository: serhii/jane-theme-tool
+commit: 66c2aedab91967282ed2d9fb263a83683a2867ae
+date: 2026-05-29T19:27:58+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add edit=true to aether:// to open imports in the editor
+A theme link can now carry edit=true to load its colors and wallpaper into
+the Aether editor instead of applying or installing them. Nothing is written
+to disk until the user clicks Apply, so it's the safe way to ship a palette as
+a starting point rather than a finished theme. edit overrides silent and
+as_omarchy_theme.
+
+Backend: extract the shared stage-into-state logic from ConfirmExternalImport
+so the new OpenExternalImportInEditor reuses it (stage + emit, no apply). The
+URL handler routes edit/omarchy/silent/default through a single precedence
+switch. The confirm dialog is parameterized on the edit flag (heading, body,
+button, action).
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
