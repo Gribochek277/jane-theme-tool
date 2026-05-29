@@ -1,0 +1,30 @@
+repository: serhii/jane-theme-tool
+commit: f02c6464e5a567a2a7d3a21b5665ec7179a05911
+date: 2026-05-29T18:46:36+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Improve default palette extraction fidelity and background choice
+Grade the chroma boost by chroma magnitude instead of a flat 2x above the
+threshold, so small intensely-saturated highlights earn proportionally more
+representation in median-cut (up to 4x) while mildly-chromatic pixels behave
+as before.
+
+Carry per-color pixel counts through extraction as normalized coverage shares
+and bias background/foreground selection toward dominant colors: a deep tone
+covering much of the image now beats a near-black speck. The bias is bounded so
+lightness still leads (a dark-mode background stays dark). Only the default
+chromatic path consumes the weights; named modes keep pure lightness extremity.
+
+Swap the downscale kernel from ApproxBiLinear to CatmullRom to preserve local
+contrast so vivid features survive sampling instead of being averaged away.
+
+Bump CacheVersion 8 -> 9 to invalidate stale palettes. Add the first unit tests
+for the extraction package covering the graded boost and dominance bias.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
