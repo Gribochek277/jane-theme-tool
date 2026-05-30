@@ -1,0 +1,33 @@
+repository: serhii/jane-theme-tool
+commit: bdef09dafa78396e67687af59f51cd6884f86677
+date: 2026-05-30T22:56:49+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Constrain extracted accents to the wallpaper's color family
+Improve palette suitability across mono and chromatic images, validated
+against 300 wallpapers (100 + 200 disjoint) with a vision-judge harness.
+
+- Monochrome: fold canonical ANSI hues into an arc around the image's hue
+  (foldHueIntoArc) instead of rotate-and-cap, so an orange/blue/teal
+  wallpaper yields a cohesive same-family palette, never a stray rainbow.
+- Classify mono vs chromatic by coverage-weighted achromatic share + hue
+  clustering, so a near-gray image with vivid specks no longer routes to
+  vivid chromatic, and a muted multi-hue image keeps its real hues.
+- Scale accent chroma from the image's salient (high-percentile) chroma so
+  a small vivid feature still drives saturation and flat-gray stays muted.
+- Rebuild the grayscale/mono lightness ramp with a guaranteed minimum step
+  and a background-headroom guard, fixing accents that collapsed together
+  on near-black and mid-toned backgrounds.
+- Chromatic path: constrain every accent to a coverage-supported image hue
+  cluster; fold gray/minority-hue picks to the nearest real cluster rather
+  than stamping in an absent canonical hue.
+- Bump cache version to 12 to invalidate palettes from older algorithms.
+- Add an AETHER_EVAL=1 suitability harness (skipped by default).
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
