@@ -1,0 +1,32 @@
+repository: serhii/jane-theme-tool
+commit: 3c918d1eabc94dc583283b25041f9d80cb4e89cc
+date: 2026-05-31T08:27:23+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Fix palette-dependent contrast bugs and tighten UI consistency
+Audit-driven design pass. The contrast fixes matter because App.svelte
+rewrites the theme tokens at runtime from the extracted wallpaper palette,
+so colors that look right on the default palette can fail on a user's.
+
+- Use text-accent-fg on the accent buttons (Apply Theme, Go to Editor,
+  Browse Files, Export) instead of text-bg-primary, so they stay legible
+  on an arbitrary extracted accent rather than only the default.
+- Add a runtime-computed --color-destructive-fg (mirrors accent-fg) and
+  use it on the destructive confirm button instead of text-white, which
+  was low-contrast on the light-pink default destructive.
+- Use text-destructive for the ColorSwatch contrast-fail badge instead of
+  raw text-red-700/300 so it remaps in light mode.
+- Add a focus trap, initial focus, and focus restore to the shared Modal;
+  fix ImagePreview's keyboard handler (Escape/arrows were dead).
+- Honor prefers-reduced-motion for component-level animations globally.
+- Normalize stray sizes to the px scale, unify dialog footer heights and
+  hover transitions, and collapse the ad-hoc disabled opacities.
+- Promote the GradientGenerator link-buttons to bordered controls.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
