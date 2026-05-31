@@ -1,0 +1,20 @@
+repository: serhii/jane-theme-tool
+commit: aeb3c49ba009bbe2074932c37633c08b26097b02
+date: 2026-05-31T08:35:55+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Extract contrastInk helper, dedup theme-fg computation
+The accent-fg and destructive-fg runtime computations were identical
+copies of the luminance -> #111116/#ffffff choice. Pull it into a single
+contrastInk(hex) helper in color.ts (alongside the other contrast logic)
+and call it from both. Also drop the dead onkeydown on the ImagePreview
+backdrop (it's never focused; the window listener handles keys) and mirror
+Modal's role="presentation" backdrop pattern.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
