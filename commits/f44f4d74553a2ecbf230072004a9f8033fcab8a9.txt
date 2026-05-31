@@ -1,0 +1,19 @@
+repository: serhii/jane-theme-tool
+commit: f44f4d74553a2ecbf230072004a9f8033fcab8a9
+date: 2026-05-31T11:10:16+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add ARIA dialog semantics and accessible control labels
+- CommandPalette: role=dialog, aria-modal, aria-label on panel; label the search input
+- KeymapDialog: role=dialog, aria-modal, aria-labelledby on panel
+- AdjustmentSlider: aria-label on the range slider and its inline value editor
+- GradientGenerator/PaletteFromColor: label the color inputs (title + aria-label)
+- HeroEmptyState: ease the inline Blueprints link's hover color like other text buttons
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
