@@ -1,0 +1,21 @@
+repository: serhii/jane-theme-tool
+commit: ddd4f4ba3a10a3dc4caa33f99d4df702074f9e6e
+date: 2026-05-31T11:47:59+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Unify tab structure and add shared card-size control
+- Extract SectionHeader (editor sections), ViewHeader (tab toolbars), and
+  WallpaperTile (Local/Favorites cards) as shared components
+- Give System Themes the same header as the other tabs; show the sidebar
+  toggle only on the Editor tab where it does something
+- Add a shared, persisted S/M/L card size (CardSizeToggle + cardsize store)
+  across Wallhaven, Local, Blueprints, and System Themes, all using
+  Wallhaven's size scale
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
