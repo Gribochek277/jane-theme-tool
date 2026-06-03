@@ -1,0 +1,22 @@
+repository: serhii/jane-theme-tool
+commit: 1e67a1feed34891a1583bea5e68e71c31399cd1e
+date: 2026-06-03T19:00:57+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Use magenta instead of purple for ANSI slot 5
+Omarchy reverted its brief purple rename back to the standard ANSI
+magenta (basecamp/omarchy 53357ace), so follow the final naming.
+
+magenta/bright_magenta is now the single canonical name; purple and
+bright_purple are dropped entirely (no engine aliases, no template
+tokens, removed from the per-app override key set and frontend labels).
+The colors.toml parser no longer falls back to purple. Unrelated purple
+usages (Yaru icon theme, palette-mood text, wallhaven filter) are kept.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
