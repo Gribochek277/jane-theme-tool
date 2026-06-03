@@ -1,0 +1,28 @@
+repository: serhii/jane-theme-tool
+commit: acf57ddc182bc569b84ef5ad4ec8b60ffe7ac66d
+date: 2026-06-03T18:49:43+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Support omarchy v4 semantic colors.toml (backward compatible)
+Omarchy v4 moves colors.toml off ANSI color0-15 onto semantic names (bg,
+fg, red/green/yellow/blue/purple/cyan, muted, the bright_* set and a fg/bg
+shade ramp) and replaces the light.mode marker with a `mode` key.
+
+- Emit the full semantic set plus `mode` in templates/colors.toml while
+  keeping color0-15, so pre-v4 omarchy and any ANSI consumer still work.
+- Parse any colors.toml flavour (legacy color0-15, standard semantic,
+  omarchy semantic) via per-slot fallback chains, reconstructing a full
+  16-slot palette even from a colorN-free file.
+- Preserve a theme's explicit accent/cursor/selection and three-valued
+  mode on import (CLI and GUI paths).
+- Switch template color tokens from magenta to purple to match omarchy's
+  naming; values are unchanged.
+- Keep writing the light.mode marker for pre-v4 omarchy installs.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
