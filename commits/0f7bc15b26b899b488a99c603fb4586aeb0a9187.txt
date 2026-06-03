@@ -1,0 +1,26 @@
+repository: serhii/jane-theme-tool
+commit: 0f7bc15b26b899b488a99c603fb4586aeb0a9187
+date: 2026-06-03T20:31:30+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Add editable shades section to the colors editor
+The fg/bg shade ramp and orange/brown were derived in Go and invisible
+in the editor. Surface them in a collapsible Shades section: each shade
+auto-derives from the base palette by default and can be pinned to an
+explicit value (stored in the extended-colors map) with reset-to-auto.
+
+- BuildVariables applies explicit overrides over the derived defaults;
+  processTemplate preserves globally pinned shades through per-app
+  RecomputeDerived via a unified explicit-key set.
+- ApplyTheme/ExportTheme now carry ExtendedColors into the writer so
+  pins actually reach generated configs.
+- Reuses the extended-colors map, the color picker, and ComputeVariables
+  rather than adding new state or bindings.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
