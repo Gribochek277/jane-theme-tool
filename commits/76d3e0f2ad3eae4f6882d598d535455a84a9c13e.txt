@@ -1,0 +1,19 @@
+repository: serhii/jane-theme-tool
+commit: 76d3e0f2ad3eae4f6882d598d535455a84a9c13e
+date: 2026-06-05T10:21:46+03:00
+author: André Klein <44199273+burninc0de@users.noreply.github.com>
+branches: main
+
+message:
+fix: use correct VS Code extension directory naming convention (#109)
+VS Code expects extensions in ~/.vscode/extensions/<publisher>.<name>-<version>/
+format. The previous path 'theme-aether' was not recognized by VS Code,
+causing the locally-installed Aether theme to be silently ignored.
+
+Fixes #108
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
