@@ -1,0 +1,15 @@
+repository: serhii/jane-theme-tool
+commit: f09fb4f032e1a83ff51fa8a938b76153d1e9a1df
+date: 2026-06-08T02:43:44+08:00
+author: sungyachang <34699444+sungyachang@users.noreply.github.com>
+branches: main
+
+message:
+Add AdditionalImages to cli/blueprints.go ThemeState initialization (#110)
+Co-authored-by: Sung-Ya Chang <sungyachang@proton.me>
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
