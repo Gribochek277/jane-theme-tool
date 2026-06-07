@@ -1,0 +1,20 @@
+repository: serhii/jane-theme-tool
+commit: 953eb1c67815c509a6ed63705957f5ca1cb7ca94
+date: 2026-06-08T02:54:19+08:00
+author: sungyachang <34699444+sungyachang@users.noreply.github.com>
+branches: main
+
+message:
+Add support for extended colors in blueprints (#111)
+Add handling for extended colors (accent, cursor, selection colors)
+when loading and applying blueprints. Extended colors are now
+properly mapped to color roles and stored in the theme state.
+
+Co-authored-by: Sung-Ya Chang <sungyachang@proton.me>
+Co-authored-by: Bjarne Øverli <bjarne.oeverli@gmail.com>
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
