@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 20f739cb82fd447969f5f85fb9f363f31b4e5711
+date: 2026-07-25T20:43:57Z
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Fix Debian release package
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
