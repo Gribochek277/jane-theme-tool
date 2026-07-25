@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: feddacf7b52de3a50d58411af6e0f4c3ca7bbafb
+date: 2026-07-25T21:55:08+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Support Omarchy v4 wallpaper engine
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
