@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 3835fd3784e6c9f7b773d1bf32e5e7091ed9d9da
+date: 2026-08-11T20:56:31+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Fix browser theme background updates
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
