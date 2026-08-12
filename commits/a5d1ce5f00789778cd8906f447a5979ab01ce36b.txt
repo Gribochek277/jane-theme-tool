@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: a5d1ce5f00789778cd8906f447a5979ab01ce36b
+date: 2026-08-12T14:37:09+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Use accent for Chromium theme
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
