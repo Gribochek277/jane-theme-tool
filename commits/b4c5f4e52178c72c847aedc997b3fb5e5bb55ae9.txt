@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: b4c5f4e52178c72c847aedc997b3fb5e5bb55ae9
+date: 2026-08-13T10:46:06+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Fix color channel sliders
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
