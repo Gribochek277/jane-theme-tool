@@ -1,0 +1,21 @@
+repository: serhii/jane-theme-tool
+commit: a44089fb0ed6d7376cc9a9d1dce793ec1524088d
+date: 2026-08-19T13:18:07+08:00
+author: Saco <34698664+Saco93@users.noreply.github.com>
+branches: main
+
+message:
+Process custom apps in the Omarchy v4 branch (#118)
+ApplyTheme only ran template.ProcessCustomApps in the pre-v4 path. On
+Omarchy v4 installs (isOmarchyV4) the dedicated v4 template renderer
+skipped it entirely, so templates in ~/.config/aether/custom/ were
+never generated.
+
+Run ProcessCustomApps in the v4 branch too, with the same warning-on-
+failure handling as the legacy path. All tests pass.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
