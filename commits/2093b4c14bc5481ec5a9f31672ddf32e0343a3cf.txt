@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 2093b4c14bc5481ec5a9f31672ddf32e0343a3cf
+date: 2026-08-22T23:32:18+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Fix WebP color extraction
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
