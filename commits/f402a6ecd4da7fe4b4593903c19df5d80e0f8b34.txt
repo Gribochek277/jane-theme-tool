@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: f402a6ecd4da7fe4b4593903c19df5d80e0f8b34
+date: 2026-08-27T16:32:35+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Disable Linux WebView GPU acceleration
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
