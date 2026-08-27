@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 01496a75df7d2b356e0bc84a39ec3e5723f3a52e
+date: 2026-08-27T14:25:55+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Move repository links to omacom-io
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
