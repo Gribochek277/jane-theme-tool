@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: a0c7386c2bdd05f4307d22719f032b8c5999158f
+date: 2026-08-28T09:12:27+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Make Omarchy app overrides opt-in
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
