@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: f7f1df9c774d9518ae0872de54c24533c72070d1
+date: 2026-08-30T21:50:00+02:00
+author: Bjarne Øverli <bjarne.oeverli@gmail.com>
+branches: main
+
+message:
+Make Omarchy own theme runtime
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
