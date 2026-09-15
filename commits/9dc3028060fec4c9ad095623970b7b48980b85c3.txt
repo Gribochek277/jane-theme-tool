@@ -1,0 +1,15 @@
+repository: serhii/jane-theme-tool
+commit: 9dc3028060fec4c9ad095623970b7b48980b85c3
+date: 2026-09-15T09:39:39-06:00
+author: Jared Whipple <11367168+jrwhip@users.noreply.github.com>
+branches: main
+
+message:
+Restore favorites for local wallpapers
+Share favorite state across wallpaper views. Coordinate refreshes and toggles, preserve state after read failures, and cover the behavior with regression tests.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
