@@ -1,0 +1,15 @@
+repository: serhii/jane-theme-tool
+commit: 434dc67ae078190408dfe04440ec4be4367b1a82
+date: 2026-09-15T13:34:57-03:00
+author: Vaz <43919529+ThiaudioTT@users.noreply.github.com>
+branches: main
+
+message:
+Add cancelable favorites export
+Export wallpaper collections with source metadata, bounded downloads, cancellation, and retained completion details. Add regression coverage for archive publication and asynchronous progress.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
