@@ -1,0 +1,15 @@
+repository: serhii/jane-theme-tool
+commit: a38f68a70d5a3b221018b6a1a14772216918f24e
+date: 2026-09-15T14:45:38-03:00
+author: Osmar Bogarín <174164899+osbgx@users.noreply.github.com>
+branches: main
+
+message:
+Add GitHub wallpaper sources
+Browse public repositories with shared wallpaper services and favorites. Bound downloads and image work, guard asynchronous results, and preserve keyboard navigation. Keep separate cache entries for different remote images.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
