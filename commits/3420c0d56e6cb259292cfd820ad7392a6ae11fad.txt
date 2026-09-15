@@ -1,0 +1,15 @@
+repository: serhii/jane-theme-tool
+commit: 3420c0d56e6cb259292cfd820ad7392a6ae11fad
+date: 2026-09-15T12:13:54-05:00
+author: Triston Armstrong <Tarmstrong95@proton.me>
+branches: main
+
+message:
+Add source-preserving wallpaper variants
+Persist wallpaper blur intent and generate derived output through native theme transactions. Add explicit folder-update confirmation and a true Omarchy wallpaper-only operation. Clarify system-theme import. Fixes #96.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
