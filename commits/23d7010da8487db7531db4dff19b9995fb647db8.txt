@@ -1,0 +1,15 @@
+repository: serhii/jane-theme-tool
+commit: 23d7010da8487db7531db4dff19b9995fb647db8
+date: 2026-09-15T17:49:03+02:00
+author: Maximilian Jakob Maag <maagmaximilian@yourlocalcloud.de>
+branches: main
+
+message:
+Add reversible color drag for template overrides
+Copy palette colors into app overrides with drag cancellation and undo support. Preserve the current Go and Wails versions. Fixes #115.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
