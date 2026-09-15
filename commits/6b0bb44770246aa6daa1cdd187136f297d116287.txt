@@ -1,0 +1,15 @@
+repository: serhii/jane-theme-tool
+commit: 6b0bb44770246aa6daa1cdd187136f297d116287
+date: 2026-09-15T18:07:50+02:00
+author: Maarten Tolhuijs <mtolhuys@hotmail.com>
+branches: main
+
+message:
+Add installed icon-theme selection
+Preserve icon choices through native theme output, blueprints, imports, history, and CLI generation. Add bounded discovery, raster previews, and regression coverage.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
