@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: c6c24029c39689993e72fd06c051d492875d84db
+date: 2026-09-20T10:33:19+02:00
+author: Bjarne Oeverli <1419214+bjarneo@users.noreply.github.com>
+branches: main
+
+message:
+Add wallpaper drag and drop
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
