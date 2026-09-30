@@ -1,0 +1,15 @@
+repository: serhii/jane-theme-tool
+commit: 699b2c9b436e3e8734e3af29b4e5d99c5c89a6f6
+date: 2026-09-30T08:29:04+02:00
+author: bjarneo <bjarneo@users.noreply.github.com>
+branches: main
+
+message:
+Update README to remove obsolete link
+Removed an outdated link from the README.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
