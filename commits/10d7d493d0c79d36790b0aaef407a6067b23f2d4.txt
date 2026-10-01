@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 10d7d493d0c79d36790b0aaef407a6067b23f2d4
+date: 2026-10-01T16:03:28+02:00
+author: bjarneo <bjarneo@users.noreply.github.com>
+branches: main
+
+message:
+Update link for omarchy-theme-hook repository
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
