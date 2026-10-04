@@ -1,0 +1,19 @@
+repository: serhii/jane-theme-tool
+commit: 29d07b1a8f474c77bf02aece948373f40abed105
+date: 2026-10-04T17:12:19+01:00
+author: Afonso Oliveira <afonso.oliveira707@gmail.com>
+branches: main
+
+message:
+Support package-managed Aether updates (#131)
+When pacman owns the running aether binary, Aether no longer checks for releases or upgrades itself. A self-upgrade overwrote a file that the package owns.
+
+- aether upgrade prints the update command: omarchy-update, yay -Syu, paru -Syu or sudo pacman -Syu.
+- The GUI hides the release indicator and never opens the terminal updater.
+- Packages for other systems can set the command at build time with -X aether/internal/update.packageUpdateCommand=<command>. This setting overrides the pacman check.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
