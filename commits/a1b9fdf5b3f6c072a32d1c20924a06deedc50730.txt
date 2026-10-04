@@ -1,0 +1,15 @@
+repository: serhii/jane-theme-tool
+commit: a1b9fdf5b3f6c072a32d1c20924a06deedc50730
+date: 2026-10-04T21:30:28+05:30
+author: Areen <areen.root@gmail.com>
+branches: main
+
+message:
+Add Oxocarbon dark and light presets (#135)
+Add the Base16 Oxocarbon dark and light schemes to PRESET_THEMES. The slot mapping matches ImportBase16.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
