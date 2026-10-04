@@ -1,0 +1,19 @@
+repository: serhii/jane-theme-tool
+commit: f96837c7d02390719e412c8ab8a084a76ce85b23
+date: 2026-10-04T18:03:16+02:00
+author: Wieniec Laurowy <184087341+wienieclaurowy@users.noreply.github.com>
+branches: main
+
+message:
+Use the xdg-desktop-portal file chooser on Linux (#133)
+Wails v2 draws GtkFileChooserDialog directly on Linux, so the file and folder dialogs ignore the picker the user configured in xdg-desktop-portal. The dialogs now call org.freedesktop.portal.FileChooser.OpenFile over D-Bus first.
+
+The GTK dialog is the fallback when no portal answers, when the OpenFile call takes more than 10 seconds, or when the portal backend fails with response 2. macOS and Windows are unchanged.
+
+Fixes #132
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
