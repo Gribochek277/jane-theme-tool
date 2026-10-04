@@ -1,0 +1,22 @@
+repository: serhii/jane-theme-tool
+commit: 2a5f08e2e56a61a8c039fce737973b7566cc2a06
+date: 2026-10-04T19:08:53+03:00
+author: munzir <munzirbh@gmail.com>
+branches: main
+
+message:
+Handle duplicate wallpapers in blueprints (#134)
+A blueprint that listed the same wallpaper twice, or two wallpapers with the same filename, froze the editor. The keyed each block in AdditionalImages.svelte threw on the repeated path, and that error stopped every later effect.
+
+- The editor drops duplicate paths and duplicate filenames when it loads a blueprint, adds an image, swaps the main wallpaper or restores an undo step. A toast tells the user what it dropped.
+- AdditionalImages.svelte no longer keys its each block by path.
+- Go stages an exact repeat of a path once, so CLI and IPC applies accept such blueprints. Two different files with the same filename still fail with the collision error.
+- applyBackendState skips values that already match local state, and App.svelte skips SyncState calls for an unchanged snapshot.
+
+Fixes #130
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
