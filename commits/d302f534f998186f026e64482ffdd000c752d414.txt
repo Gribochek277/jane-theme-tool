@@ -1,0 +1,18 @@
+repository: serhii/jane-theme-tool
+commit: d302f534f998186f026e64482ffdd000c752d414
+date: 2026-11-01T09:35:29+01:00
+author: ademiguelhub <andres.dmdb@gmail.com>
+branches: main
+
+message:
+Install default wallpapers into the configured folder (#140)
+installDefaultWallpapers always wrote to ~/Wallpapers/Aether, so a user
+who had chosen another wallpaper folder got ~/Wallpapers recreated on
+every launch. It now installs into the configured folder, and skips a
+configured folder that is missing instead of creating it.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
