@@ -1,0 +1,18 @@
+repository: serhii/jane-theme-tool
+commit: a7a7c3799da25a1102a1ab6105a67e5db95d495f
+date: 2026-11-18T08:00:27+01:00
+author: cotin18 <cotin18@gmail.com>
+branches: main
+
+message:
+Add exact Wallhaven resolution filtering (#141)
+The Wallhaven resolution filter now has exact sizes next to the minimum sizes. An exact choice sends the resolutions parameter instead of atleast, so a 5120x1440 screen gets 5120x1440 wallpapers.
+
+- The CLI accepts --resolution for --search-wallhaven and --wallhaven-thumbs.
+- A saved Any resolution choice now restores at startup.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
