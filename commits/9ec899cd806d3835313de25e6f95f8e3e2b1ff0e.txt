@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 9ec899cd806d3835313de25e6f95f8e3e2b1ff0e
+date: 2026-12-01T19:27:24+01:00
+author: Bjarne Oeverli <bjarneo@users.noreply.github.com>
+branches: main
+
+message:
+Update golden Omarchy bundle files for dark selection contrast
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
