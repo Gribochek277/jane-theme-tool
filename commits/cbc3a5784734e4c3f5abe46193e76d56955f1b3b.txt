@@ -1,0 +1,22 @@
+repository: serhii/jane-theme-tool
+commit: cbc3a5784734e4c3f5abe46193e76d56955f1b3b
+date: 2026-12-01T12:16:20-06:00
+author: glaziermag <130600081+glaziermag@users.noreply.github.com>
+branches: main
+
+message:
+Build the amd64 release on ubuntu-24.04 (#150)
+ubuntu-latest is now Ubuntu 26.04, where gcc defaults to
+-march=x86-64-v3. The v4.33.0 amd64 binary therefore requires x86-64-v3
+and does not start on older CPUs.
+
+Use ubuntu-24.04, the same release as the arm64 job. The binary then
+requires only the x86-64 baseline again, as in v4.32.0.
+
+Co-authored-by: glaziermag <glaziermag@users.noreply.github.com>
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
