@@ -1,0 +1,65 @@
+repository: serhii/jane-theme-tool
+commit: 8aa7f2ce8c7ad3caa376bdba8c6b236e94e2bfa9
+date: 2026-12-01T19:18:41+01:00
+author: bjarneo <bjarneo@users.noreply.github.com>
+branches: main
+
+message:
+Redesign the Aether UI and target Omarchy 4.5 and later (#148)
+* Replace the header with a navigation rail and screens
+
+* Move editor actions to a top bar and a status bar
+
+* Rebuild the editor with a tabbed panel, a hero and a palette grid
+
+* Turn the color picker into an always visible inspector
+
+* Add wallpaper colors, app previews and color uses to the editor
+
+* Give all wallpaper sources one card and a details panel
+
+* Add an All wallpaper source with counts and search
+
+* Add palette strips, a hue filter and Wallhaven tags to wallpapers
+
+* Rebuild the library cards with apply, active state and sorting
+
+* Add bundled Base16 presets and search to the library
+
+* Turn the image editor into a full page with looks, groups and zoom
+
+* Add save as copy, palette impact and channel curves to the image editor
+
+* Update the docs for the new screens
+
+* Fix the findings of the redesign review
+
+* Require Omarchy 4.5 or later in the CLI
+
+* Show a blocking window on unsupported Omarchy versions
+
+* Remove the app list from the color inspector
+
+* Remove macOS support
+
+* Remove the desktop icon theme picker
+
+* Render custom apps and run post-apply scripts on Omarchy
+
+* Remove standalone mode
+
+* Make the terminal and Neovim previews look like Omarchy
+
+* Make the desktop preview look like Omarchy
+
+* Update the docs and the release workflow for Omarchy 4.5
+
+* Fix the findings of the Omarchy-only review
+
+* Improve first-launch onboarding and add a Skip button
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
