@@ -1,0 +1,43 @@
+repository: serhii/jane-theme-tool
+commit: 051e6e160d68f089cb3fd2c3f36164e937ba24c2
+date: 2026-12-01T23:50:10+05:30
+author: Taksh Kothari <takshkothari09@gmail.com>
+branches: main
+
+message:
+Use a readable selection color on generated dark themes (#144)
+* Give untouched dark themes a readable selection pair.
+
+Omarchy keeps selection_foreground when a theme sets it, so the legacy default of the background colour lands on a fill that is only slightly lighter. Use the same bright_foreground stock themes fall back to, and keep the fill token on that derived surface.
+
+* Cover the dark selection pair and a second derive.
+
+The default dark foreground should be bright_fg on the derived fill, a custom pair should stay put, and running the derive again should not move it.
+
+* Pin the reported dark wallpaper selection contrast.
+
+A background of #050603 was shipping selection text in that same colour. Keep the derived fill and require the text on it to clear 4.5:1.
+
+* Align selection after extended colors are applied.
+
+Generate passes the stored selection pair in as overrides, which put the background colour back on the fill. Align once those values are in place so a custom pair still wins.
+
+* Check a stored default selection pair still aligns.
+
+The extended colors on a generated theme repeat the legacy pair. That input has to come out as bright text on the derived fill, while a hand-picked pair stays as written.
+
+* Keep light-mode selection text on the background colour.
+
+Light themes already put that light colour on a much darker fill. The stored default pair should not be rewritten there.
+
+* Preserve explicit selection overrides during dark selection alignment
+
+---------
+
+Co-authored-by: Bjarne Oeverli <bjarneo@users.noreply.github.com>
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
