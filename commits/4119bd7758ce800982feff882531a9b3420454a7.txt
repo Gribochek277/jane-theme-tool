@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 4119bd7758ce800982feff882531a9b3420454a7
+date: 2026-12-12T12:18:53+01:00
+author: Bjarne Oeverli <bjarneo@users.noreply.github.com>
+branches: main
+
+message:
+Add Aether screenshots to the README
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
