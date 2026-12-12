@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: a22c2d02ebb577cd0d08d8ae051ce205316d586e
+date: 2026-12-12T11:51:18+01:00
+author: Bjarne Oeverli <bjarneo@users.noreply.github.com>
+branches: main
+
+message:
+Move the Neovim colorscheme chooser to the editor
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
