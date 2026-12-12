@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: f927034f79bc33c9c7da562b0089833b1cda683d
+date: 2026-12-12T13:09:36+01:00
+author: Bjarne Oeverli <bjarneo@users.noreply.github.com>
+branches: main
+
+message:
+Prepare the Aether 5 release and document the Omarchy requirement
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
