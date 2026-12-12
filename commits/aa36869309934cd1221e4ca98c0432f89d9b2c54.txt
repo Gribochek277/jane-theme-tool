@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: aa36869309934cd1221e4ca98c0432f89d9b2c54
+date: 2026-12-12T13:21:22+01:00
+author: Bjarne Oeverli <bjarneo@users.noreply.github.com>
+branches: main
+
+message:
+Add the Aether 5 launch video to the README
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
