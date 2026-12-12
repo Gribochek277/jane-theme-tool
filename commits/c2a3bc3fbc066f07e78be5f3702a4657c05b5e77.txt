@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: c2a3bc3fbc066f07e78be5f3702a4657c05b5e77
+date: 2026-12-12T11:22:56+01:00
+author: Bjarne Oeverli <bjarneo@users.noreply.github.com>
+branches: main
+
+message:
+Show all theme colors and simplify the Aether editor
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
