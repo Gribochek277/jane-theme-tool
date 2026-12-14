@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 18b9d8cf9bc942c1f40c2a9b7e5c1a605cd4a02f
+date: 2026-12-14T18:00:58+01:00
+author: Bjarne Oeverli <bjarneo@users.noreply.github.com>
+branches: main
+
+message:
+Accept large images and remove the window max size
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
