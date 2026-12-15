@@ -1,0 +1,32 @@
+repository: serhii/jane-theme-tool
+commit: bc94df6650db07d32e3c15101558210e5314ca92
+date: 2026-12-15T19:05:33+01:00
+author: Bjarne Oeverli <bjarneo@users.noreply.github.com>
+branches: main
+
+message:
+Translate the interface into all Omarchy languages
+Aether now follows the language that you pick under Omarchy's
+Setup > Region > Language. It reads ~/.config/omarchy/language and
+switches live when the language changes.
+
+- Add catalogs for the 49 Omarchy languages other than English. The
+  English text is the key, as in the Omarchy apps.
+- Wrap every visible frontend string with t(), tc(), tn() or N_().
+- Use the Omarchy plural rules and number formats.
+- Mirror the layout for Arabic, Persian, Hebrew and Urdu. Image, color
+  and preview surfaces stay left to right.
+- Translate the blocking message on an unsupported system.
+- Add npm run i18n, npm run i18n:check and catalog tests.
+- Translate the Comment line of the desktop entries.
+
+Go error text and the CLI stay in English. docs/translations.md tells
+how to fix a translation.
+
+Refs #149
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
