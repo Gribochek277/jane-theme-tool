@@ -1,0 +1,16 @@
+repository: serhii/jane-theme-tool
+commit: c89fe0ecc18ede7e1c6f4bf47cb02f3ae02cfcd4
+date: 2026-12-24T22:31:35+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+Install frontend dependencies with npm ci
+npm install rewrote frontend/package-lock.json on each build. npm ci keeps
+the lockfile unchanged.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
