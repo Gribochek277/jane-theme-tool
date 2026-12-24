@@ -1,0 +1,28 @@
+repository: serhii/jane-theme-tool
+commit: 6244f23eb109176ec0b41f3b59e0a62ae3528e1c
+date: 2026-12-24T22:09:04+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+Run standalone without Omarchy and keep the v5 code
+Restore the standalone profile of Aether 4 inside the v5 code base:
+
+- Treat a system without the omarchy command as supported, so the CLI and
+  the GUI start instead of showing the blocked screen.
+- ApplyTheme writes the full template set into ~/.config/aether/theme,
+  applies the Zed and VSCode editor themes, renders the custom apps and
+  starts their post-apply.sh hooks when Omarchy is not installed.
+- SaveAndApplyTheme, ThemeFolderExists and ExportTheme use
+  ~/.config/aether/themes as the saved themes root in standalone mode.
+- CurrentThemeColorsPath falls back to the Aether theme directory, so the
+  theme watcher, --current-theme and the current theme import work.
+- Add build-standalone and install-standalone make targets. The binary
+  installs to /usr/local/bin/aether and reports scripts/standalone-update.sh
+  as its updater, so the upstream release binary cannot replace it.
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
