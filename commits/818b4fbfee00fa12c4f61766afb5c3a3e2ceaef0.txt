@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: 818b4fbfee00fa12c4f61766afb5c3a3e2ceaef0
+date: 2026-12-29T14:00:35+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+Fix light palettes and app theme colors
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
