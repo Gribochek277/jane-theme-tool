@@ -1,0 +1,14 @@
+repository: serhii/jane-theme-tool
+commit: d585925c0141b7b7f872150d25524a37849cb8ce
+date: 2026-12-29T12:44:26+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+Add Dolphin theme integration
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
